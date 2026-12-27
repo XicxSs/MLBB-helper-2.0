@@ -57,7 +57,7 @@ def main() -> None:
     if not set(localized_by_id).issubset(csharp_names) or not set(localized_by_id).issubset(builder_names):
         raise SystemExit("The app and seed builder must contain a Russian name for every bundled hero.")
 
-    completion_method = service_source.split("static IEnumerable<string> GetCompletionItems", 1)[1].split("ImageSource GetItemImage", 1)[0]
+    completion_method = service_source.split("IEnumerable<string> GetCompletionItems", 1)[1].split("ImageSource GetItemImage", 1)[0]
     completion_arrays = re.findall(r"new\[\]\s*\{([^}]*)\}", completion_method)
     if not completion_arrays:
         raise SystemExit("No build-completion item sets were found in DataService.")
