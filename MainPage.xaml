@@ -1,78 +1,63 @@
-```csharp
-using System.Collections.ObjectModel;
-using MlbbHelper.Models;
-using MlbbHelper.Services;
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MlbbHelper.MainPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#070D1E">
+    <Grid RowDefinitions="Auto,Auto,Auto,*,Auto" Padding="20,48,20,12" RowSpacing="16">
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#070D1E" Offset="0" />
+                <GradientStop Color="#0B1C3B" Offset="0.58" />
+                <GradientStop Color="#07152C" Offset="1" />
+            </LinearGradientBrush>
+        </Grid.Background>
 
-namespace MlbbHelper;
+        <Grid Grid.Row="0" ColumnDefinitions="*,Auto" VerticalOptions="Center">
+            <VerticalStackLayout Spacing="3">
+                <Label x:Name="PageTitle" Text="Герои" FontSize="30" FontAttributes="Bold" TextColor="#F1F7FF" />
+                <Label x:Name="PatchLabel" Text="Загрузка данных…" FontSize="13" TextColor="#8DBCEB" />
+            </VerticalStackLayout>
+            <Border Grid.Column="1" WidthRequest="44" HeightRequest="44" Stroke="#31517F" StrokeThickness="1"
+                    StrokeShape="RoundRectangle 15" BackgroundColor="#14284B" VerticalOptions="Center">
+                <Label Text="✦" FontSize="21" TextColor="#71D5FF" HorizontalOptions="Center" VerticalOptions="Center" />
+            </Border>
+        </Grid>
 
-public partial class MainPage : ContentPage
-{
-    readonly ObservableCollection<Hero> _shown = new();
-    bool _started;
+        <Border Grid.Row="1" Stroke="#294872" StrokeThickness="1" StrokeShape="RoundRectangle 17"
+                BackgroundColor="#142747" Padding="14,0" HeightRequest="52">
+            <Grid ColumnDefinitions="Auto,*" ColumnSpacing="10">
+                <Label Text="⌕" FontSize="25" TextColor="#83B7E9" VerticalOptions="Center" />
+                <Entry x:Name="SearchEntry" Grid.Column="1" Placeholder="Поиск героя" PlaceholderColor="#7897BC"
+                       TextColor="#F0F6FF" BackgroundColor="Transparent" ClearButtonVisibility="WhileEditing"
+                       TextChanged="OnSearchChanged" />
+            </Grid>
+        </Border>
 
-    public MainPage()
-    {
-        InitializeComponent();
-        HeroList.ItemsSource = _shown;
-    }
+        <ScrollView Grid.Row="2" Orientation="Horizontal" HorizontalScrollBarVisibility="Never">
+            <HorizontalStackLayout x:Name="RoleFilters" Spacing="8">
+                <Button x:Name="AllFilter" Text="Все" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Танк" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Боец" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Убийца" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Маг" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Стрелок" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+                <Button Text="Поддержка" Clicked="OnRoleFilterClicked" Style="{StaticResource FilterChip}" />
+            </HorizontalStackLayout>
+        </ScrollView>
 
-    protected override async void OnAppearing()
-    {
-        base.OnAppearing();
-        if (_started) return;
-        _started = true;
+        <ContentView x:Name="TabContent" Grid.Row="3" Opacity="1" />
 
-        await DataService.Instance.LoadAsync();
-        ApplyFilter();
-        await CheckUpdatesAsync();
-    }
-
-    void ApplyFilter()
-    {
-        var list = DataService.Instance.Search(SearchEntry.Text ?? "");
-        _shown.Clear();
-        foreach (var hero in list)
-            _shown.Add(hero);
-
-        var data = DataService.Instance.Data;
-        PatchLabel.Text = $"Патч {data.Patch}  •  героев: {data.Heroes.Count}";
-    }
-
-    async Task CheckUpdatesAsync()
-    {
-        StatusLabel.Text = "Проверка обновлений…";
-        var result = await DataService.Instance.UpdateAsync();
-        switch (result)
-        {
-            case UpdateResult.Updated:
-                ApplyFilter();
-                StatusLabel.Text = $"Данные обновлены до патча {DataService.Instance.Data.Patch}";
-                break;
-            case UpdateResult.UpToDate:
-                StatusLabel.Text = "Установлены актуальные данные";
-                break;
-            default:
-                StatusLabel.Text = "Нет соединения. Используются сохранённые данные";
-                break;
-        }
-
-        // Поиск портретов героев; список обновляется, если найдены новые картинки
-        if (await DataService.Instance.ResolveImagesAsync())
-            ApplyFilter();
-    }
-
-    void OnSearchChanged(object? sender, TextChangedEventArgs e) => ApplyFilter();
-
-    async void OnRefreshing(object? sender, EventArgs e)
-    {
-        await CheckUpdatesAsync();
-        Refresh.IsRefreshing = false;
-    }
-
-    async void OnHeroTapped(object? sender, TappedEventArgs e)
-    {
-        if (sender is BindableObject view && view.BindingContext is Hero hero)
-            await Navigation.PushAsync(new HeroPage(hero));
-    }
-}
-```
+        <Border Grid.Row="4" Stroke="#243B61" StrokeThickness="1" StrokeShape="RoundRectangle 23"
+                BackgroundColor="#101F3A" Padding="8,7" Margin="0,0,0,4">
+            <Grid ColumnDefinitions="*,*,*">
+                <Button x:Name="HeroesTab" Grid.Column="0" Text="♙  Герои" Clicked="OnTabClicked"
+                        BackgroundColor="Transparent" TextColor="#6ED5FF" FontAttributes="Bold" FontSize="13" />
+                <Button x:Name="BuildsTab" Grid.Column="1" Text="⚔  Сборки" Clicked="OnTabClicked"
+                        BackgroundColor="Transparent" TextColor="#8FA9CA" FontSize="13" />
+                <Button x:Name="FavoritesTab" Grid.Column="2" Text="☆  Избранное" Clicked="OnTabClicked"
+                        BackgroundColor="Transparent" TextColor="#8FA9CA" FontSize="13" />
+            </Grid>
+        </Border>
+    </Grid>
+</ContentPage>

@@ -1,4 +1,3 @@
-```csharp
 using MlbbHelper.Models;
 using MlbbHelper.Services;
 
@@ -45,4 +44,3 @@ public partial class HeroPage : ContentPage
             await Navigation.PushAsync(new HeroPage(counter.Hero));
     }
 }
-```

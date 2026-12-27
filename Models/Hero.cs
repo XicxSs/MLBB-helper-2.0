@@ -1,4 +1,3 @@
-```csharp
 using System.Text.Json.Serialization;
 
 namespace MlbbHelper.Models;
@@ -41,4 +40,3 @@ public class CounterView
     public Hero Hero { get; set; } = null!;
     public string Reason { get; set; } = "";
 }
-```

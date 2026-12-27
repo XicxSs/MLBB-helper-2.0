@@ -1,4 +1,3 @@
-```csharp
 namespace MlbbHelper;
 
 public partial class App : Application
@@ -14,4 +13,3 @@ public partial class App : Application
         return new Window(new NavigationPage(new MainPage()));
     }
 }
-```
