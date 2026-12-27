@@ -1,4 +1,5 @@
 using System.Text.Json;
+using System.Threading;
 using Microsoft.Maui.Controls;
 using Microsoft.Maui.Graphics;
 using Microsoft.Maui.Storage;
@@ -25,6 +26,7 @@ public partial class MainPage : ContentPage
     MainTab _selectedTab;
     readonly HashSet<string> _favoriteIds = new(StringComparer.OrdinalIgnoreCase);
     readonly SemaphoreSlim _transitionLock = new(1, 1);
+    CancellationTokenSource? _searchDebounce;
     bool _started;
 
     public MainPage()
@@ -203,7 +205,21 @@ public partial class MainPage : ContentPage
         };
     }
 
-    void OnSearchChanged(object? sender, TextChangedEventArgs e) => ApplyFilter();
+    async void OnSearchChanged(object? sender, TextChangedEventArgs e)
+    {
+        _searchDebounce?.Cancel();
+        _searchDebounce?.Dispose();
+        var debounce = _searchDebounce = new CancellationTokenSource();
+        try
+        {
+            await Task.Delay(140, debounce.Token);
+            if (ReferenceEquals(_searchDebounce, debounce))
+                ApplyFilter();
+        }
+        catch (OperationCanceledException)
+        {
+        }
+    }
 
     void OnLaneFilterTapped(object? sender, EventArgs e)
     {

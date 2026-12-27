@@ -2505,7 +2505,7 @@
     },
     {
       "Id": "barats",
-      "Name": "Баратс",
+      "Name": "Бартс",
       "NameEn": "Barats",
       "Roles": [
         "Tank",
@@ -2652,7 +2652,7 @@
     },
     {
       "Id": "baxia",
-      "Name": "Баксия",
+      "Name": "Баксий",
       "NameEn": "Baxia",
       "Roles": [
         "Tank"
@@ -3326,7 +3326,7 @@
     },
     {
       "Id": "brody",
-      "Name": "Броди",
+      "Name": "Броуди",
       "NameEn": "Brody",
       "Roles": [
         "Marksman"
@@ -3825,7 +3825,7 @@
     },
     {
       "Id": "chang-e",
-      "Name": "Чанъэ",
+      "Name": "Чан'Э",
       "NameEn": "Chang'e",
       "Roles": [
         "Mage"
@@ -4246,7 +4246,7 @@
     },
     {
       "Id": "cici",
-      "Name": "Сиси",
+      "Name": "Чичи",
       "NameEn": "Cici",
       "Roles": [
         "Fighter"
@@ -4402,7 +4402,7 @@
     },
     {
       "Id": "claude",
-      "Name": "Клод",
+      "Name": "Клауд",
       "NameEn": "Claude",
       "Roles": [
         "Marksman"
@@ -4941,7 +4941,7 @@
     },
     {
       "Id": "dyrroth",
-      "Name": "Диррот",
+      "Name": "Дариус",
       "NameEn": "Dyrroth",
       "Roles": [
         "Fighter"
@@ -5650,7 +5650,7 @@
     },
     {
       "Id": "eudora",
-      "Name": "Эудора",
+      "Name": "Эйдора",
       "NameEn": "Eudora",
       "Roles": [
         "Mage"
@@ -7553,7 +7553,7 @@
     },
     {
       "Id": "gusion",
-      "Name": "Гусион",
+      "Name": "Госсен",
       "NameEn": "Gusion",
       "Roles": [
         "Assassin"
@@ -8436,7 +8436,7 @@
     },
     {
       "Id": "helcurt",
-      "Name": "Хелкерт",
+      "Name": "Хелкарт",
       "NameEn": "Helcurt",
       "Roles": [
         "Assassin"
@@ -9056,7 +9056,7 @@
     },
     {
       "Id": "irithel",
-      "Name": "Иритэль",
+      "Name": "Иритель",
       "NameEn": "Irithel",
       "Roles": [
         "Marksman"
@@ -9319,7 +9319,7 @@
     },
     {
       "Id": "jawhead",
-      "Name": "Джаухед",
+      "Name": "Кусака",
       "NameEn": "Jawhead",
       "Roles": [
         "Fighter"
@@ -10154,7 +10154,7 @@
     },
     {
       "Id": "kaja",
-      "Name": "Каджа",
+      "Name": "Кайя",
       "NameEn": "Kaja",
       "Roles": [
         "Support"
@@ -12422,7 +12422,7 @@
     },
     {
       "Id": "lunox",
-      "Name": "Лунокс",
+      "Name": "Люнокс",
       "NameEn": "Lunox",
       "Roles": [
         "Mage"
@@ -12568,7 +12568,7 @@
     },
     {
       "Id": "luo-yi",
-      "Name": "Ло И",
+      "Name": "Ло Йи",
       "NameEn": "Luo Yi",
       "Roles": [
         "Mage"
@@ -15381,7 +15381,7 @@
     },
     {
       "Id": "pharsa",
-      "Name": "Фарса",
+      "Name": "Фаша",
       "NameEn": "Pharsa",
       "Roles": [
         "Mage"
@@ -15486,7 +15486,7 @@
     },
     {
       "Id": "phoveus",
-      "Name": "Фовеус",
+      "Name": "Фовиус",
       "NameEn": "Phoveus",
       "Roles": [
         "Fighter"
@@ -15906,7 +15906,7 @@
     },
     {
       "Id": "rafaela",
-      "Name": "Рафаэла",
+      "Name": "Рафаэль",
       "NameEn": "Rafaela",
       "Roles": [
         "Support"
@@ -16265,7 +16265,7 @@
     },
     {
       "Id": "saber",
-      "Name": "Сэйбер",
+      "Name": "Сабер",
       "NameEn": "Saber",
       "Roles": [
         "Assassin"
@@ -16620,7 +16620,7 @@
     },
     {
       "Id": "silvanna",
-      "Name": "Сильванна",
+      "Name": "Сильвана",
       "NameEn": "Silvanna",
       "Roles": [
         "Fighter"
@@ -16868,7 +16868,7 @@
     },
     {
       "Id": "sun",
-      "Name": "Сун",
+      "Name": "Сан",
       "NameEn": "Sun",
       "Roles": [
         "Fighter"
@@ -17077,7 +17077,7 @@
     },
     {
       "Id": "suyou",
-      "Name": "Сую",
+      "Name": "Су Е",
       "NameEn": "Suyou",
       "Roles": [
         "Assassin",
@@ -17183,7 +17183,7 @@
     },
     {
       "Id": "terizla",
-      "Name": "Теризла",
+      "Name": "Тэризла",
       "NameEn": "Terizla",
       "Roles": [
         "Fighter",
@@ -18730,7 +18730,7 @@
     },
     {
       "Id": "yi-sun-shin",
-      "Name": "И Сун-Шин",
+      "Name": "Ли Сун-Син",
       "NameEn": "Yi Sun-shin",
       "Roles": [
         "Assassin",
@@ -19052,7 +19052,7 @@
     },
     {
       "Id": "yu-zhong",
-      "Name": "Юй Чжун",
+      "Name": "Чонг",
       "NameEn": "Yu Zhong",
       "Roles": [
         "Fighter"
@@ -19440,7 +19440,7 @@
     },
     {
       "Id": "zhask",
-      "Name": "Жаск",
+      "Name": "Заск",
       "NameEn": "Zhask",
       "Roles": [
         "Mage"

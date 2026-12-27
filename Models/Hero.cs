@@ -62,6 +62,12 @@ public sealed class Hero
 
     [JsonIgnore]
     public string FavoriteGlyph => IsFavorite ? "★" : "☆";
+
+    [JsonIgnore]
+    public string SearchIndex => string.Join(' ', new[]
+    {
+        Name, NameEn, Id.Replace('-', ' '), RoleDisplay, LaneDisplay
+    }).ToLowerInvariant().Replace('ё', 'е');
 }
 
 public sealed class HeroCounter
@@ -113,12 +119,22 @@ public sealed class Build
 public sealed class CounterView
 {
     public Hero Hero { get; set; } = null!;
+    public Hero SelectedHero { get; set; } = null!;
     public double Advantage { get; set; }
+    public bool IsCounter { get; set; }
+    public string Reason { get; set; } = "";
 
     [JsonIgnore]
-    public string AdvantageText => Advantage > 0
-        ? $"Преимущество +{Advantage.ToString("0.#", CultureInfo.GetCultureInfo("ru-RU"))} п. п."
-        : "Подходит против этого героя";
+    public string AdvantageText
+    {
+        get
+        {
+            var value = Advantage.ToString("0.#", CultureInfo.GetCultureInfo("ru-RU"));
+            return IsCounter
+                ? $"По статистике: {Hero.Name} против {SelectedHero.Name} +{value} п. п."
+                : $"По статистике: {SelectedHero.Name} против {Hero.Name} +{value} п. п.";
+        }
+    }
 }
 
 public sealed class BuildCardView
@@ -131,4 +147,8 @@ public sealed class BuildItemView
 {
     public string Name { get; set; } = "";
     public ImageSource Image { get; set; } = null!;
+    public bool IsCore { get; set; }
+
+    [JsonIgnore]
+    public string SourceLabel => IsCore ? "ЯДРО" : "ДОБАВЛЕНО";
 }
