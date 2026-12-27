@@ -121,6 +121,7 @@ public sealed class CounterView
     public Hero Hero { get; set; } = null!;
     public Hero SelectedHero { get; set; } = null!;
     public double Advantage { get; set; }
+    public string Rank { get; set; } = "all";
     public bool IsCounter { get; set; }
     public string Reason { get; set; } = "";
 
@@ -130,9 +131,10 @@ public sealed class CounterView
         get
         {
             var value = Advantage.ToString("0.#", CultureInfo.GetCultureInfo("ru-RU"));
+            var rank = GameLocalization.RankName(Rank);
             return IsCounter
-                ? $"По статистике: {Hero.Name} против {SelectedHero.Name} +{value} п. п."
-                : $"По статистике: {SelectedHero.Name} против {Hero.Name} +{value} п. п.";
+                ? $"{rank}: {Hero.Name} против {SelectedHero.Name} +{value} п. п."
+                : $"{rank}: {SelectedHero.Name} против {Hero.Name} +{value} п. п.";
         }
     }
 }

@@ -152,15 +152,15 @@ public sealed class DataService
 
     public List<CounterView> GetCounters(Hero hero, string rank = "all")
     {
-        return hero.Counters
-            .Where(counter => counter.Advantage > 0 && string.Equals(counter.Rank, rank, StringComparison.OrdinalIgnoreCase)
-                              && Find(counter.HeroId) is not null)
+        return GetRankedItems(hero.Counters, rank, counter => counter.Rank)
+            .Where(counter => counter.Advantage > 0 && Find(counter.HeroId) is not null)
             .OrderByDescending(counter => counter.Advantage)
             .Select(counter => new CounterView
             {
                 Hero = Find(counter.HeroId)!,
                 SelectedHero = hero,
                 Advantage = counter.Advantage,
+                Rank = counter.Rank,
                 IsCounter = true,
                 Reason = CounterExplanationService.Explain(hero, Find(counter.HeroId)!, opponentCountersSelectedHero: true)
             })
@@ -169,26 +169,26 @@ public sealed class DataService
 
     public List<CounterView> GetGoodAgainst(Hero hero, string rank = "all")
     {
-        return hero.GoodAgainst
-            .Where(counter => counter.Advantage > 0 && string.Equals(counter.Rank, rank, StringComparison.OrdinalIgnoreCase)
-                              && Find(counter.HeroId) is not null)
+        return GetRankedItems(hero.GoodAgainst, rank, counter => counter.Rank)
+            .Where(counter => counter.Advantage > 0 && Find(counter.HeroId) is not null)
             .OrderByDescending(counter => counter.Advantage)
             .Select(counter => new CounterView
             {
                 Hero = Find(counter.HeroId)!,
                 SelectedHero = hero,
                 Advantage = counter.Advantage,
+                Rank = counter.Rank,
                 IsCounter = false,
                 Reason = CounterExplanationService.Explain(hero, Find(counter.HeroId)!, opponentCountersSelectedHero: false)
             })
             .ToList();
     }
 
-    public List<Build> GetBuilds(Hero hero, string rank = "all") => hero.Builds
-        .Where(build => string.Equals(build.Rank, rank, StringComparison.OrdinalIgnoreCase)).ToList();
+    public List<Build> GetBuilds(Hero hero, string rank = "all") =>
+        GetRankedItems(hero.Builds, rank, build => build.Rank);
 
-    public List<BuildCardView> GetBuildCards(Hero hero, string rank = "all") => hero.Builds
-        .Where(build => string.Equals(build.Rank, rank, StringComparison.OrdinalIgnoreCase))
+    public List<BuildCardView> GetBuildCards(Hero hero, string rank = "all") =>
+        GetRankedItems(hero.Builds, rank, build => build.Rank)
         .Select(build =>
         {
             var coreItems = build.Items.Take(3).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
@@ -209,6 +209,15 @@ public sealed class DataService
             };
         })
         .ToList();
+
+    static List<T> GetRankedItems<T>(IEnumerable<T> items, string requestedRank, Func<T, string> rankSelector)
+    {
+        var exactRank = items.Where(item => string.Equals(rankSelector(item), requestedRank, StringComparison.OrdinalIgnoreCase)).ToList();
+        if (exactRank.Count > 0 || string.Equals(requestedRank, "all", StringComparison.OrdinalIgnoreCase))
+            return exactRank;
+
+        return items.Where(item => string.Equals(rankSelector(item), "all", StringComparison.OrdinalIgnoreCase)).ToList();
+    }
 
     static IEnumerable<string> GetCompletionItems(string lane, Hero hero)
     {

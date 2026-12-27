@@ -65,11 +65,34 @@ public static class CounterExplanationService
 
         if (advantaged.Roles.Contains("Assassin", StringComparer.OrdinalIgnoreCase)
             && pressured.Roles.Any(role => role is "Mage" or "Marksman" or "Support"))
-            return $"Убийце проще добраться до уязвимой задней линии: взрывной урон и мобильность помогают наказать {pressured.Name} за плохую позицию.";
+            return $"Типичный механизм: убийца за счёт мобильности и взрывного урона может быстро добраться до уязвимой задней линии и наказать {pressured.Name} за плохую позицию.";
 
         if (advantaged.Roles.Contains("Tank", StringComparer.OrdinalIgnoreCase)
             && pressured.Roles.Contains("Assassin", StringComparer.OrdinalIgnoreCase))
-            return $"Запас прочности и контроль танка затрудняют убийце быстрый выход на цель и позволяют команде ответить на его врыв.";
+            return $"Типичный механизм: запас прочности и контроль танка затрудняют убийце быстрый выход на цель и позволяют команде ответить на врыв {pressured.Name}.";
+
+        if (advantaged.Roles.Contains("Marksman", StringComparer.OrdinalIgnoreCase)
+            && pressured.Roles.Any(role => role is "Tank" or "Fighter"))
+            return $"Типичный механизм: дальние постоянные атаки позволяют стрелку держать дистанцию и постепенно изматывать ближнего {pressured.Name}, если тот не может надёжно начать бой.";
+
+        if (advantaged.Roles.Contains("Fighter", StringComparer.OrdinalIgnoreCase)
+            && pressured.Roles.Any(role => role is "Mage" or "Marksman" or "Support"))
+            return $"Типичный механизм: боец может пережить часть ответного урона, сократить дистанцию и продолжить давление на {pressured.Name} в ближнем бою.";
+
+        if (advantaged.Roles.Contains("Fighter", StringComparer.OrdinalIgnoreCase)
+            && pressured.Roles.Contains("Assassin", StringComparer.OrdinalIgnoreCase))
+            return $"Типичный механизм: запас здоровья и продолжительный урон бойца помогают пережить короткий прокаст убийцы и выиграть затяжную стычку.";
+
+        if (advantaged.Roles.Contains("Mage", StringComparer.OrdinalIgnoreCase)
+            && pressured.Roles.Any(role => role is "Fighter" or "Tank"))
+            return $"Типичный механизм: маг может наносить урон и накладывать контроль с дистанции, пока ближний {pressured.Name} пытается подойти.";
+
+        if (advantaged.Roles.Contains("Tank", StringComparer.OrdinalIgnoreCase)
+            && pressured.Roles.Any(role => role is "Mage" or "Marksman" or "Support"))
+            return $"Типичный механизм: танк выдерживает ответный урон и может связать контролем {pressured.Name}, если доберётся до задней линии.";
+
+        if (advantaged.Roles.Contains("Support", StringComparer.OrdinalIgnoreCase))
+            return $"Типичный механизм: поддержка меняет размены лечением, защитой или контролем союзников; её перевес чаще проявляется в командном бою, а не в одиночной дуэли с {pressured.Name}.";
 
         return "Статистика показывает разницу доли побед, но источник не указывает механику именно этой пары. Учитывайте состав команды, сборку и текущий патч.";
     }
