@@ -123,14 +123,14 @@ public partial class MainPage : ContentPage
         try
         {
             var direction = (int)next > (int)_selectedTab ? 1 : -1;
-            await HeroList.FadeTo(0, 100, Easing.CubicIn);
+            await HeroList.FadeToAsync(0, 100, Easing.CubicIn);
             _selectedTab = next;
             HeroList.TranslationX = 18 * direction;
             UpdateTabStyles();
             ApplyFilter();
             await Task.WhenAll(
-                HeroList.FadeTo(1, 190, Easing.CubicOut),
-                HeroList.TranslateTo(0, 0, 190, Easing.CubicOut));
+                HeroList.FadeToAsync(1, 190, Easing.CubicOut),
+                HeroList.TranslateToAsync(0, 0, 190, Easing.CubicOut));
         }
         finally
         {

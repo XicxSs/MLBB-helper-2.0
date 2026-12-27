@@ -84,10 +84,10 @@ public partial class HeroPage : ContentPage
 
         if (builds.Count > 0)
         {
-            var rank = builds[0].Rank.Equals("all", StringComparison.OrdinalIgnoreCase)
+            var rankDescription = builds[0].Rank.Equals("all", StringComparison.OrdinalIgnoreCase)
                 ? "всех рангов"
                 : $"ранга «{GameLocalization.RankName(builds[0].Rank)}»";
-            BuildNoteLabel.Text = $"Варианты для {rank} по статистике рейтинговых матчей. Это не персональные сборки про-игроков. Предметы подписаны под иконками.";
+            BuildNoteLabel.Text = $"Варианты для {rankDescription} по статистике рейтинговых матчей. Это не персональные сборки про-игроков. Предметы подписаны под иконками.";
         }
         else
         {
@@ -125,7 +125,7 @@ public partial class HeroPage : ContentPage
         {
             var current = _showingBuilds ? BuildSection : CounterSection;
             var next = showBuilds ? BuildSection : CounterSection;
-            await current.FadeTo(0, 90, Easing.CubicIn);
+            await current.FadeToAsync(0, 90, Easing.CubicIn);
             current.IsVisible = false;
             next.Opacity = 0;
             next.TranslationX = showBuilds ? 14 : -14;
@@ -133,8 +133,8 @@ public partial class HeroPage : ContentPage
             _showingBuilds = showBuilds;
             UpdateSectionStyles();
             await Task.WhenAll(
-                next.FadeTo(1, 180, Easing.CubicOut),
-                next.TranslateTo(0, 0, 180, Easing.CubicOut));
+                next.FadeToAsync(1, 180, Easing.CubicOut),
+                next.TranslateToAsync(0, 0, 180, Easing.CubicOut));
             await PageScroll.ScrollToAsync(0, 0, true);
         }
         finally
