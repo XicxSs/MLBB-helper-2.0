@@ -61,6 +61,13 @@
 
                 <Label Text="Контрпики" FontSize="22" FontAttributes="Bold" TextColor="#EAF6FF" />
 
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <Label x:Name="MetaStatusLabel" Text="Загрузка статистики…" FontSize="12" TextColor="#8FC8FF"
+                           VerticalOptions="Center" />
+                    <Button Grid.Column="1" Text="Обновить" Clicked="OnRefreshMetaClicked"
+                            Padding="12,6" FontSize="12" BackgroundColor="#18375C" TextColor="#72D7FF" />
+                </Grid>
+
                 <Label x:Name="WeaknessLabel" FontSize="14" TextColor="#A9D3FF" IsVisible="False" />
 
                 <Label x:Name="NoCountersLabel" Text="Для этого героя контрпики пока не добавлены."
@@ -100,8 +107,40 @@
                     </BindableLayout.ItemTemplate>
                 </VerticalStackLayout>
 
+                <Label Text="Кого герой контрит" FontSize="20" FontAttributes="Bold" TextColor="#EAF6FF" />
+                <Label x:Name="NoGoodAgainstLabel" Text="Нет данных о матчапах для выбранного ранга."
+                       TextColor="#8FC8FF" IsVisible="False" />
+                <VerticalStackLayout x:Name="GoodAgainstBox" Spacing="12">
+                    <BindableLayout.ItemTemplate>
+                        <DataTemplate>
+                            <Border Style="{StaticResource Glass}" Padding="12">
+                                <Border.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnCounterTapped" />
+                                </Border.GestureRecognizers>
+                                <Grid ColumnDefinitions="Auto,*" ColumnSpacing="16">
+                                    <Border WidthRequest="54" HeightRequest="54" StrokeShape="RoundRectangle 15"
+                                            Stroke="#72D7A7" StrokeThickness="1.5" BackgroundColor="#15305F">
+                                        <Grid>
+                                            <Label Text="{Binding Hero.Initial}" FontSize="23" FontAttributes="Bold"
+                                                   TextColor="#D0FFE7" HorizontalOptions="Center" VerticalOptions="Center" />
+                                            <Image Source="{Binding Hero.ImageUrl}" Aspect="AspectFill" />
+                                        </Grid>
+                                    </Border>
+                                    <VerticalStackLayout Grid.Column="1" VerticalOptions="Center" Spacing="3">
+                                        <Label Text="{Binding Hero.Name}" FontSize="16" FontAttributes="Bold" TextColor="#EAF6FF" />
+                                        <Label Text="{Binding Reason}" FontSize="12" TextColor="#A9D3FF" />
+                                    </VerticalStackLayout>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </BindableLayout.ItemTemplate>
+                </VerticalStackLayout>
+
                 <Label Text="Актуальные сборки" FontSize="22" FontAttributes="Bold"
                        TextColor="#EAF6FF" Margin="0,10,0,0" />
+
+                <Picker x:Name="RankPicker" Title="Ранг: все" SelectedIndexChanged="OnRankChanged"
+                        TextColor="#EAF6FF" TitleColor="#8FC8FF" BackgroundColor="#122545" />
 
                 <Label x:Name="BuildNoteLabel" FontSize="12" TextColor="#8FC8FF" IsVisible="False" />
 
@@ -126,12 +165,16 @@
                                             </DataTemplate>
                                         </BindableLayout.ItemTemplate>
                                     </FlexLayout>
+                                    <Label Text="{Binding TalentSummary}" FontSize="12" TextColor="#A9D3FF" />
                                     <Label Text="{Binding Extra}" FontSize="12" TextColor="#8FC8FF" />
                                 </VerticalStackLayout>
                             </Border>
                         </DataTemplate>
                     </BindableLayout.ItemTemplate>
                 </VerticalStackLayout>
+
+                <Label Text="Источник: MLBB Dex · сборки и контрпики по статистике рейтинговых матчей. Данные не привязаны к личным аккаунтам про-игроков."
+                       FontSize="11" TextColor="#7796BC" Margin="0,0,0,4" />
 
             </VerticalStackLayout>
         </ScrollView>

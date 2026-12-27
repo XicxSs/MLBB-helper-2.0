@@ -38,7 +38,7 @@ public partial class MainPage : ContentPage
             await DataService.Instance.LoadAsync();
             ApplyFilter();
             PatchLabel.Text = DataService.Instance.Data.Heroes.Count == 0
-                ? "Данные героев пока не добавлены"
+                ? "Нет данных героев · проверьте соединение"
                 : $"Патч {DataService.Instance.Data.Patch}  •  героев: {DataService.Instance.Data.Heroes.Count}";
             await RefreshDataAsync();
         }
@@ -48,11 +48,11 @@ public partial class MainPage : ContentPage
         }
     }
 
-    async Task RefreshDataAsync()
+    async Task RefreshDataAsync(bool force = false)
     {
         try
         {
-            var result = await DataService.Instance.UpdateAsync();
+            var result = await DataService.Instance.UpdateAsync(force);
             if (result == UpdateResult.Updated)
             {
                 PatchLabel.Text = $"Патч {DataService.Instance.Data.Patch}  •  данные обновлены";
@@ -63,7 +63,6 @@ public partial class MainPage : ContentPage
                 PatchLabel.Text = $"Патч {DataService.Instance.Data.Patch}  •  офлайн данные";
             }
 
-            if (await DataService.Instance.ResolveImagesAsync()) ApplyFilter();
         }
         catch
         {
@@ -176,7 +175,8 @@ public partial class MainPage : ContentPage
 
         heroes = _selectedTab switch
         {
-            AppTab.Builds => heroes.Where(h => DataService.Instance.GetBuilds(h).Builds.Count > 0).ToList(),
+            // Ranked build data is fetched on demand from the hero detail screen.
+            AppTab.Builds => heroes,
             AppTab.Favorites => heroes.Where(h => _favorites.Contains(h.Id)).ToList(),
             _ => heroes
         };
@@ -245,6 +245,15 @@ public partial class MainPage : ContentPage
         else await SwitchTabAsync(AppTab.Heroes);
     }
 
+    async void OnRefreshTapped(object? sender, TappedEventArgs e)
+    {
+        PatchLabel.Text = "Обновляем каталог…";
+        await Task.WhenAll(RefreshDataAsync(force: true), RefreshGlyph.RotateTo(360, 550, Easing.CubicInOut));
+        RefreshGlyph.Rotation = 0;
+        if (DataService.Instance.Data.Heroes.Count == 0)
+            PatchLabel.Text = "Нет соединения · локальные данные недоступны";
+    }
+
     void OnRoleFilterClicked(object? sender, EventArgs e)
     {
         if (sender is not Button button) return;
@@ -302,7 +311,7 @@ public partial class MainPage : ContentPage
     {
         public static BuildSummaryConverter Instance { get; } = new();
         public object Convert(object? value, Type targetType, object? parameter, System.Globalization.CultureInfo culture) =>
-            value is IEnumerable<Build> builds && builds.Any() ? $"{builds.Count()} сборок" : "Типовая сборка роли";
+            value is IEnumerable<Build> builds && builds.Any() ? $"{builds.Count()} сборок" : "Открыть актуальные сборки";
         public object ConvertBack(object? value, Type targetType, object? parameter, System.Globalization.CultureInfo culture) => throw new NotSupportedException();
     }
 }

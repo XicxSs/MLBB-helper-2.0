@@ -20,7 +20,10 @@
             </VerticalStackLayout>
             <Border Grid.Column="1" WidthRequest="44" HeightRequest="44" Stroke="#31517F" StrokeThickness="1"
                     StrokeShape="RoundRectangle 15" BackgroundColor="#14284B" VerticalOptions="Center">
-                <Label Text="✦" FontSize="21" TextColor="#71D5FF" HorizontalOptions="Center" VerticalOptions="Center" />
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Tapped="OnRefreshTapped" />
+                </Border.GestureRecognizers>
+                <Label x:Name="RefreshGlyph" Text="↻" FontSize="23" TextColor="#71D5FF" HorizontalOptions="Center" VerticalOptions="Center" />
             </Border>
         </Grid>
 
