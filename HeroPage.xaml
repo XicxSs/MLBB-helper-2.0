@@ -56,6 +56,15 @@
                     </Grid>
                 </Border>
 
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <Label Text="МЕТА ПО РАНГУ" FontSize="10" CharacterSpacing="1.5"
+                           FontAttributes="Bold" TextColor="#89B7DE" VerticalOptions="Center" />
+                    <Picker x:Name="RankPicker" Grid.Column="1" Title="Все ранги"
+                            SelectedIndexChanged="OnRankChanged" TextColor="#EAF6FF"
+                            TitleColor="#91B5D9" BackgroundColor="#182A49"
+                            WidthRequest="190" />
+                </Grid>
+
                 <Border Style="{StaticResource Glass}" Padding="4">
                     <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
                         <Button x:Name="CounterTabButton" Grid.Column="0" Text="Контрпики"
@@ -103,6 +112,41 @@
                                                    TextColor="#9CBDE0" />
                                             <Label Text="{Binding AdvantageText}" FontSize="11"
                                                    FontAttributes="Bold" TextColor="#74D9FF" />
+                                        </VerticalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="3" Margin="0,8,0,0">
+                        <Label Text="Кого герой контрит" FontSize="18" FontAttributes="Bold"
+                               TextColor="#EDF7FF" />
+                        <Label Text="Матчапы, где герой показывает преимущество по статистике."
+                               FontSize="12" TextColor="#91B5D9" />
+                    </VerticalStackLayout>
+                    <Label x:Name="NoGoodAgainstLabel"
+                           Text="Для этого героя пока нет данных по сильным матчапам."
+                           IsVisible="False" FontSize="13" TextColor="#A9C7E4" Padding="12,10" />
+                    <VerticalStackLayout x:Name="GoodAgainstBox" Spacing="9">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate>
+                                <Border Style="{StaticResource Glass}" Padding="9">
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCounterTapped" CommandParameter="{Binding .}" />
+                                    </Border.GestureRecognizers>
+                                    <Grid ColumnDefinitions="52,*" ColumnSpacing="11">
+                                        <Border WidthRequest="52" HeightRequest="62" Stroke="#5572D8A5"
+                                                StrokeThickness="1" StrokeShape="RoundRectangle 14"
+                                                BackgroundColor="#172D50">
+                                            <Image Source="{Binding Hero.Portrait}" Aspect="AspectFill" />
+                                        </Border>
+                                        <VerticalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                                            <Label Text="{Binding Hero.Name}" FontSize="15" FontAttributes="Bold"
+                                                   TextColor="#EDF7FF" />
+                                            <Label Text="{Binding Hero.RoleDisplay}" FontSize="11" TextColor="#9CBDE0" />
+                                            <Label Text="{Binding AdvantageText}" FontSize="11" FontAttributes="Bold"
+                                                   TextColor="#82E4C5" />
                                         </VerticalStackLayout>
                                     </Grid>
                                 </Border>

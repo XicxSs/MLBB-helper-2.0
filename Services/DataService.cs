@@ -88,7 +88,7 @@ public sealed class DataService
         return changed ? UpdateResult.Updated : UpdateResult.UpToDate;
     }
 
-    public async Task<bool> RefreshHeroDetailsAsync(Hero hero)
+    public async Task<bool> RefreshHeroDetailsAsync(Hero hero, string rank = "all")
     {
         var countersTask = TryGetStringAsync($"{ApiBase}/heroes/{Uri.EscapeDataString(hero.Id)}/counters");
         var buildsTask = TryGetStringAsync($"{ApiBase}/heroes/{Uri.EscapeDataString(hero.Id)}/builds");
@@ -99,9 +99,9 @@ public sealed class DataService
         var changed = false;
 
         if (countersJson is not null)
-            changed |= MergeCounters(hero, countersJson);
+            changed |= MergeCounters(hero, countersJson, rank);
         if (buildsJson is not null)
-            changed |= MergeBuilds(hero, buildsJson);
+            changed |= MergeBuilds(hero, buildsJson, rank);
 
         if (changed)
             await SaveCacheAsync();
@@ -134,10 +134,10 @@ public sealed class DataService
     public Hero? Find(string id) => Data.Heroes.FirstOrDefault(hero =>
         string.Equals(hero.Id, id, StringComparison.OrdinalIgnoreCase));
 
-    public List<CounterView> GetCounters(Hero hero)
+    public List<CounterView> GetCounters(Hero hero, string rank = "all")
     {
         return hero.Counters
-            .Where(counter => counter.Advantage > 0)
+            .Where(counter => counter.Advantage > 0 && string.Equals(counter.Rank, rank, StringComparison.OrdinalIgnoreCase))
             .OrderByDescending(counter => counter.Advantage)
             .Select(counter => new CounterView
             {
@@ -148,9 +148,25 @@ public sealed class DataService
             .ToList();
     }
 
-    public List<Build> GetBuilds(Hero hero) => hero.Builds;
+    public List<CounterView> GetGoodAgainst(Hero hero, string rank = "all")
+    {
+        return hero.GoodAgainst
+            .Where(counter => counter.Advantage > 0 && string.Equals(counter.Rank, rank, StringComparison.OrdinalIgnoreCase))
+            .OrderByDescending(counter => counter.Advantage)
+            .Select(counter => new CounterView
+            {
+                Hero = Find(counter.HeroId)!,
+                Advantage = counter.Advantage
+            })
+            .Where(counter => counter.Hero is not null)
+            .ToList();
+    }
 
-    public List<BuildCardView> GetBuildCards(Hero hero) => hero.Builds
+    public List<Build> GetBuilds(Hero hero, string rank = "all") => hero.Builds
+        .Where(build => string.Equals(build.Rank, rank, StringComparison.OrdinalIgnoreCase)).ToList();
+
+    public List<BuildCardView> GetBuildCards(Hero hero, string rank = "all") => hero.Builds
+        .Where(build => string.Equals(build.Rank, rank, StringComparison.OrdinalIgnoreCase))
         .Select(build => new BuildCardView
         {
             Build = build,
@@ -335,7 +351,7 @@ public sealed class DataService
         }
     }
 
-    static bool MergeCounters(Hero hero, string json)
+    static bool MergeCounters(Hero hero, string json, string requestedRank)
     {
         try
         {
@@ -343,32 +359,41 @@ public sealed class DataService
             if (!TryGetData(document.RootElement, out var payload) || payload.ValueKind != JsonValueKind.Object)
                 return false;
 
-            var allRanks = TryGetRank(payload, out var rankData) ? rankData : default;
-            if (allRanks.ValueKind != JsonValueKind.Object
-                || !allRanks.TryGetProperty("weak", out var weak)
-                || weak.ValueKind != JsonValueKind.Array)
+            var allRanks = TryGetRank(payload, requestedRank, out var rankData, out var actualRank) ? rankData : default;
+            if (allRanks.ValueKind != JsonValueKind.Object)
                 return false;
 
-            var counters = new List<HeroCounter>();
-            foreach (var item in weak.EnumerateArray().Take(8))
+            static List<HeroCounter> ReadCounterList(JsonElement rankData, string property, string selectedHeroId, string rank)
             {
-                var id = ReadString(item, "slug");
-                if (string.IsNullOrWhiteSpace(id) || id == hero.Id)
-                    continue;
+                var counters = new List<HeroCounter>();
+                if (!rankData.TryGetProperty(property, out var entries) || entries.ValueKind != JsonValueKind.Array)
+                    return counters;
 
-                var advantage = ReadDouble(item, "advantage");
-                if (advantage is null)
-                    continue;
-
-                counters.Add(new HeroCounter
+                foreach (var item in entries.EnumerateArray().Take(8))
                 {
-                    HeroId = id,
-                    Advantage = Math.Round(Math.Abs(advantage.Value), 1),
-                    Rank = "all"
-                });
+                    var id = ReadString(item, "slug");
+                    if (string.IsNullOrWhiteSpace(id) || id == selectedHeroId)
+                        continue;
+                    var advantage = ReadDouble(item, "advantage");
+                    if (advantage is null)
+                        continue;
+
+                    counters.Add(new HeroCounter
+                    {
+                        HeroId = id,
+                        Advantage = Math.Round(Math.Abs(advantage.Value), 1),
+                        Rank = rank
+                    });
+                }
+                return counters;
             }
 
-            hero.Counters = counters;
+            var weak = ReadCounterList(allRanks, "weak", hero.Id, actualRank);
+            var strong = ReadCounterList(allRanks, "strong", hero.Id, actualRank);
+            if (weak.Count == 0 && strong.Count == 0)
+                return false;
+            hero.Counters = hero.Counters.Where(item => !string.Equals(item.Rank, actualRank, StringComparison.OrdinalIgnoreCase)).Concat(weak).ToList();
+            hero.GoodAgainst = hero.GoodAgainst.Where(item => !string.Equals(item.Rank, actualRank, StringComparison.OrdinalIgnoreCase)).Concat(strong).ToList();
             return true;
         }
         catch
@@ -377,7 +402,7 @@ public sealed class DataService
         }
     }
 
-    static bool MergeBuilds(Hero hero, string json)
+    static bool MergeBuilds(Hero hero, string json, string requestedRank)
     {
         try
         {
@@ -391,7 +416,7 @@ public sealed class DataService
                 if (!payload.TryGetProperty(lane, out var laneData) || laneData.ValueKind != JsonValueKind.Object)
                     continue;
 
-                if (!TryGetRank(laneData, out var rankData) || rankData.ValueKind != JsonValueKind.Array)
+                if (!TryGetRank(laneData, requestedRank, out var rankData, out var rank) || rankData.ValueKind != JsonValueKind.Array)
                     continue;
 
                 foreach (var item in rankData.EnumerateArray().Take(3))
@@ -400,7 +425,6 @@ public sealed class DataService
                     if (items.Count == 0)
                         continue;
 
-                    var rank = ReadRankName(laneData);
                     var build = new Build
                     {
                         Title = $"{GameLocalization.LaneName(lane)} · {GameLocalization.RankName(rank)}",
@@ -420,7 +444,9 @@ public sealed class DataService
             if (builds.Count == 0)
                 return false;
 
-            hero.Builds = builds;
+            var loadedRanks = builds.Select(build => build.Rank).ToHashSet(StringComparer.OrdinalIgnoreCase);
+            hero.Builds = hero.Builds.Where(build => !loadedRanks.Contains(build.Rank))
+                .Concat(builds).ToList();
             return true;
         }
         catch
@@ -463,6 +489,31 @@ public sealed class DataService
         }
 
         selected = default;
+        return false;
+    }
+
+    static bool TryGetRank(JsonElement ranks, string requestedRank, out JsonElement selected, out string actualRank)
+    {
+        if (ranks.ValueKind == JsonValueKind.Object
+            && ranks.TryGetProperty(requestedRank, out selected)
+            && selected.ValueKind is JsonValueKind.Object or JsonValueKind.Array
+            && (selected.ValueKind != JsonValueKind.Array || selected.GetArrayLength() > 0))
+        {
+            actualRank = requestedRank;
+            return true;
+        }
+
+        if (ranks.ValueKind == JsonValueKind.Object
+            && ranks.TryGetProperty("all", out selected)
+            && selected.ValueKind is JsonValueKind.Object or JsonValueKind.Array
+            && (selected.ValueKind != JsonValueKind.Array || selected.GetArrayLength() > 0))
+        {
+            actualRank = "all";
+            return true;
+        }
+
+        selected = default;
+        actualRank = "";
         return false;
     }
 
@@ -531,6 +582,7 @@ public sealed class DataService
             hero.Roles ??= new List<string>();
             hero.Lanes ??= new List<string>();
             hero.Counters ??= new List<HeroCounter>();
+            hero.GoodAgainst ??= new List<HeroCounter>();
             hero.Builds ??= new List<Build>();
         }
     }

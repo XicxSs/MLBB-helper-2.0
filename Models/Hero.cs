@@ -26,7 +26,10 @@ public sealed class Hero
     public List<string> Lanes { get; set; } = new();
     public string Image { get; set; } = "";
     public string? ImageUrl { get; set; }
+    [JsonIgnore]
+    public bool IsFavorite { get; set; }
     public List<HeroCounter> Counters { get; set; } = new();
+    public List<HeroCounter> GoodAgainst { get; set; } = new();
     public List<Build> Builds { get; set; } = new();
 
     [JsonIgnore]
@@ -53,6 +56,12 @@ public sealed class Hero
 
     [JsonIgnore]
     public string Initial => string.IsNullOrWhiteSpace(Name) ? "?" : Name[..1];
+
+    [JsonIgnore]
+    public string BuildLabel => Builds.Count == 0 ? "Сборки загрузятся в профиле" : $"Сборок: {Builds.Count}";
+
+    [JsonIgnore]
+    public string FavoriteGlyph => IsFavorite ? "★" : "☆";
 }
 
 public sealed class HeroCounter

@@ -210,6 +210,28 @@
           "WinRate": 55.7,
           "PickRate": 2.34
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "cici",
+          "Advantage": 4.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "claude",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 2.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -314,6 +336,18 @@
           "WinRate": 55.38,
           "PickRate": 2.81
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "granger",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -417,6 +451,33 @@
           "Spell": "Вспышка",
           "WinRate": 61.82,
           "PickRate": 2.06
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "uranus",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanzo",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -581,6 +642,113 @@
           "WinRate": 63.41,
           "PickRate": 1.92
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "chip",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gloo",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "tigreal",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "barats",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "atlas",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "faramis",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "phoveus",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "martis",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -743,6 +911,38 @@
           "WinRate": 58.5,
           "PickRate": 1.08
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "phoveus",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "barats",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "odette",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "saber",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "freya",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -848,6 +1048,23 @@
           "WinRate": 19.18,
           "PickRate": 2.69
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "mathilda",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harith",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -951,6 +1168,68 @@
           "Spell": "Вспышка",
           "WinRate": 56.07,
           "PickRate": 3.78
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "alice",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "marcel",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "balmond",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "faramis",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "uranus",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kaja",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -1059,6 +1338,33 @@
           "WinRate": 63.1,
           "PickRate": 1.66
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "karrie",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lunox",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -1164,6 +1470,33 @@
           "WinRate": 52.57,
           "PickRate": 1.38
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "cici",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -1267,6 +1600,73 @@
           "Spell": "Вспышка",
           "WinRate": 53.6,
           "PickRate": 1.78
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "layla",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "estes",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aamon",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cyclops",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zilong",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bane",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chang-e",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -1430,6 +1830,28 @@
           "WinRate": 53.37,
           "PickRate": 2.09
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "tigreal",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -1533,6 +1955,13 @@
           "Spell": "Вспышка",
           "WinRate": 54.75,
           "PickRate": 2
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 5.9,
+          "Rank": "all"
         }
       ]
     },
@@ -1696,6 +2125,13 @@
           "WinRate": 57.14,
           "PickRate": 1.18
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "fanny",
+          "Advantage": 2.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -1857,6 +2293,38 @@
           "Spell": "Вспышка",
           "WinRate": 53.43,
           "PickRate": 0.99
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "saber",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "martis",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "miya",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -2021,6 +2489,18 @@
           "WinRate": 57.24,
           "PickRate": 1.58
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "baxia",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 2.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -2125,6 +2605,48 @@
           "Spell": "Вспышка",
           "WinRate": 59.53,
           "PickRate": 2.66
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "phoveus",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "argus",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alucard",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.3,
+          "Rank": "all"
         }
       ]
     },
@@ -2288,6 +2810,48 @@
           "WinRate": 50.93,
           "PickRate": 1.13
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "obsidia",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "saber",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "freya",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "claude",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -2392,6 +2956,48 @@
           "WinRate": 53.85,
           "PickRate": 3.66
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "estes",
+          "Advantage": 5.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "belerick",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "baxia",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -2495,6 +3101,33 @@
           "Spell": "Вспышка",
           "WinRate": 56.21,
           "PickRate": 1.85
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "miya",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "melissa",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -2602,6 +3235,93 @@
           "WinRate": 52.91,
           "PickRate": 2.52
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "x-borg",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "atlas",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valir",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "thamuz",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "baxia",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "carmilla",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 1.2,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -2706,6 +3426,28 @@
           "WinRate": 56.43,
           "PickRate": 2.56
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "karina",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "belerick",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -2809,6 +3551,48 @@
           "Spell": "Вспышка",
           "WinRate": 61.72,
           "PickRate": 4.2
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "ling",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "wanwan",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fanny",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "masha",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "obsidia",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -2915,6 +3699,23 @@
           "WinRate": 57.38,
           "PickRate": 3.34
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chip",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 1.8,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -3019,7 +3820,8 @@
           "WinRate": 55.59,
           "PickRate": 1.78
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "chang-e",
@@ -3123,7 +3925,8 @@
           "WinRate": 50.45,
           "PickRate": 2.21
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "chip",
@@ -3227,6 +4030,43 @@
           "Spell": "Вспышка",
           "WinRate": 52.51,
           "PickRate": 1.77
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "helcurt",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zilong",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -3390,6 +4230,18 @@
           "WinRate": 48.15,
           "PickRate": 1.33
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "fanny",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -3493,6 +4345,58 @@
           "Spell": "Вспышка",
           "WinRate": 56.67,
           "PickRate": 3.06
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "balmond",
+          "Advantage": 4.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "thamuz",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "belerick",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "granger",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 1.4,
+          "Rank": "all"
         }
       ]
     },
@@ -3598,6 +4502,18 @@
           "WinRate": 53.97,
           "PickRate": 3.03
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "chang-e",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -3701,6 +4617,13 @@
           "Spell": "Вспышка",
           "WinRate": 55.72,
           "PickRate": 4.09
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "karina",
+          "Advantage": 3.1,
+          "Rank": "all"
         }
       ]
     },
@@ -3806,6 +4729,63 @@
           "WinRate": 57.54,
           "PickRate": 3.94
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "natalia",
+          "Advantage": 5.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "wanwan",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "marcel",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "mathilda",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -3909,6 +4889,53 @@
           "Spell": "Восстановление",
           "WinRate": 57.6,
           "PickRate": 3.55
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cici",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "obsidia",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "tigreal",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -4072,6 +5099,23 @@
           "WinRate": 54.29,
           "PickRate": 2.1
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "uranus",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -4176,6 +5220,43 @@
           "Spell": "Натиск",
           "WinRate": 61.91,
           "PickRate": 1.79
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "harith",
+          "Advantage": 3.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alice",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "claude",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "odette",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "freya",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "angela",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -4282,6 +5363,103 @@
           "WinRate": 58.38,
           "PickRate": 4.81
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 6.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "mathilda",
+          "Advantage": 4.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "jawhead",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "marcel",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yin",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "phoveus",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chang-e",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "argus",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 1.1,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -4385,6 +5563,88 @@
           "Spell": "Очищение",
           "WinRate": 58.99,
           "PickRate": 3.79
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "faramis",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alice",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cyclops",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cici",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "masha",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "balmond",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "obsidia",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "uranus",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "angela",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -4490,6 +5750,23 @@
           "WinRate": 54.23,
           "PickRate": 4.04
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "floryn",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.1,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -4593,6 +5870,33 @@
           "Spell": "Возмездие",
           "WinRate": 46.49,
           "PickRate": 1.66
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "granger",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yve",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -4757,6 +6061,28 @@
           "WinRate": 48.49,
           "PickRate": 1.36
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "gloo",
+          "Advantage": 5.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "wanwan",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sun",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 1.8,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -4860,6 +6186,53 @@
           "Spell": "Восстановление",
           "WinRate": 55.49,
           "PickRate": 8.58
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "marcel",
+          "Advantage": 4.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alice",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "x-borg",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ling",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "faramis",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "masha",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -4965,6 +6338,28 @@
           "WinRate": 46.12,
           "PickRate": 1.4
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "angela",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fanny",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "floryn",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "freya",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -5069,6 +6464,48 @@
           "Spell": "Возмездие",
           "WinRate": 60.78,
           "PickRate": 3.45
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "alucard",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lunox",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -5231,6 +6668,23 @@
           "Spell": "Возмездие",
           "WinRate": 56.42,
           "PickRate": 2.44
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "masha",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -5395,6 +6849,23 @@
           "WinRate": 54.02,
           "PickRate": 1.24
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "odette",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "miya",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -5557,6 +7028,88 @@
           "WinRate": 61.7,
           "PickRate": 3.46
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "aamon",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "jawhead",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chang-e",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karina",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harley",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yin",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 1.2,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -5660,6 +7213,23 @@
           "Spell": "Вспышка",
           "WinRate": 56.78,
           "PickRate": 3.19
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "barats",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -5765,6 +7335,23 @@
           "WinRate": 39.82,
           "PickRate": 3.55
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "karina",
+          "Advantage": 4.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bane",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -5838,6 +7425,13 @@
           "Spell": "Вспышка",
           "WinRate": 54.36,
           "PickRate": 2.45
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "martis",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -5942,6 +7536,18 @@
           "Spell": "Вспышка",
           "WinRate": 55.9,
           "PickRate": 1.38
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lunox",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -6105,6 +7711,18 @@
           "WinRate": 32.3,
           "PickRate": 1.06
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "aamon",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -6208,6 +7826,18 @@
           "Spell": "Щит",
           "WinRate": 58.61,
           "PickRate": 8.52
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -6313,6 +7943,38 @@
           "WinRate": 55.65,
           "PickRate": 2.58
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -6416,6 +8078,43 @@
           "Spell": "Очищение",
           "WinRate": 49.53,
           "PickRate": 3.7
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 1.4,
+          "Rank": "all"
         }
       ]
     },
@@ -6580,6 +8279,18 @@
           "WinRate": 45.19,
           "PickRate": 1.08
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "melissa",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -6683,6 +8394,43 @@
           "Spell": "Возмездие",
           "WinRate": 53.39,
           "PickRate": 7.76
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "aamon",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yve",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "granger",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 1.0,
+          "Rank": "all"
         }
       ]
     },
@@ -6846,6 +8594,53 @@
           "WinRate": 51.34,
           "PickRate": 4.73
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "x-borg",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valir",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanzo",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bane",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -6978,6 +8773,38 @@
           "WinRate": 58.41,
           "PickRate": 2.47
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "granger",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yin",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "helcurt",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harley",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -7081,6 +8908,18 @@
           "Spell": "Возмездие",
           "WinRate": 51.25,
           "PickRate": 7.22
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "hanzo",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.2,
+          "Rank": "all"
         }
       ]
     },
@@ -7186,6 +9025,33 @@
           "WinRate": 55.11,
           "PickRate": 1.48
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "layla",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "miya",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -7289,6 +9155,13 @@
           "Spell": "Спринт",
           "WinRate": 57.97,
           "PickRate": 2.16
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.3,
+          "Rank": "all"
         }
       ]
     },
@@ -7394,6 +9267,53 @@
           "Spell": "Вспышка",
           "WinRate": 54.62,
           "PickRate": 6.13
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "estes",
+          "Advantage": 5.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cyclops",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yve",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "floryn",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "melissa",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -7557,6 +9477,18 @@
           "WinRate": 48.63,
           "PickRate": 1.92
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 2.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -7662,6 +9594,28 @@
           "WinRate": 52.59,
           "PickRate": 1.38
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "layla",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zilong",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.1,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -7765,6 +9719,38 @@
           "Spell": "Возмездие",
           "WinRate": 51.32,
           "PickRate": 5.86
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "yve",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sun",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -7929,6 +9915,13 @@
           "WinRate": 48.53,
           "PickRate": 2.5
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 2.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8034,6 +10027,18 @@
           "WinRate": 57.11,
           "PickRate": 2.69
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 3.0,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8138,6 +10143,13 @@
           "WinRate": 58.04,
           "PickRate": 1.48
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 4.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8241,6 +10253,43 @@
           "Spell": "Вспышка",
           "WinRate": 55,
           "PickRate": 2.72
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "valir",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 1.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -8347,6 +10396,13 @@
           "WinRate": 53.9,
           "PickRate": 3.75
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "fanny",
+          "Advantage": 2.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8451,6 +10507,73 @@
           "WinRate": 57.1,
           "PickRate": 2.58
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "natalia",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "marcel",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "helcurt",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ling",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zilong",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8554,6 +10677,58 @@
           "Spell": "Очищение",
           "WinRate": 54.56,
           "PickRate": 3.54
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "alice",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "baxia",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "balmond",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "uranus",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "thamuz",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -8717,6 +10892,23 @@
           "WinRate": 58.73,
           "PickRate": 2.06
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "yin",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "miya",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -8820,6 +11012,73 @@
           "Spell": "Вспышка",
           "WinRate": 59.13,
           "PickRate": 4.52
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alucard",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "wanwan",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "mathilda",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "layla",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -8984,6 +11243,28 @@
           "WinRate": 52.13,
           "PickRate": 8.18
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "sun",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -9087,6 +11368,13 @@
           "Spell": "Возмездие",
           "WinRate": 48.21,
           "PickRate": 6.8
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.3,
+          "Rank": "all"
         }
       ]
     },
@@ -9192,6 +11480,18 @@
           "WinRate": 58.33,
           "PickRate": 4.23
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "argus",
+          "Advantage": 2.1,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -9296,6 +11596,18 @@
           "WinRate": 54.33,
           "PickRate": 1.83
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -9399,6 +11711,23 @@
           "Spell": "Возмездие",
           "WinRate": 58.56,
           "PickRate": 3.52
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "saber",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -9505,6 +11834,53 @@
           "WinRate": 57.49,
           "PickRate": 3.68
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "claude",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "marcel",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "belerick",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "baxia",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "carmilla",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -9608,6 +11984,53 @@
           "Spell": "Возмездие",
           "WinRate": 59.48,
           "PickRate": 4.52
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "hanzo",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "x-borg",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "atlas",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "silvanna",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "carmilla",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vale",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -9713,6 +12136,103 @@
           "Spell": "Восстановление",
           "WinRate": 59.89,
           "PickRate": 1.67
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "cyclops",
+          "Advantage": 9.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chang-e",
+          "Advantage": 5.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harley",
+          "Advantage": 5.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bane",
+          "Advantage": 5.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 5.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "floryn",
+          "Advantage": 4.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 4.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "angela",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aamon",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karrie",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "jawhead",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -9876,6 +12396,28 @@
           "WinRate": 60.51,
           "PickRate": 3.19
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "ling",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -9979,6 +12521,48 @@
           "Spell": "Вспышка",
           "WinRate": 54.9,
           "PickRate": 2.39
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "gloo",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kaja",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "wanwan",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karina",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "mathilda",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -10084,6 +12668,18 @@
           "WinRate": 52.92,
           "PickRate": 1.68
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "estes",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "faramis",
+          "Advantage": 2.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -10188,6 +12784,13 @@
           "WinRate": 51.59,
           "PickRate": 4.72
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "miya",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -10291,6 +12894,83 @@
           "Spell": "Восстановление",
           "WinRate": 64.11,
           "PickRate": 8.97
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "atlas",
+          "Advantage": 5.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sun",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "akai",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "belerick",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chip",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "martis",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lancelot",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kaja",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -10454,6 +13134,23 @@
           "WinRate": 48.74,
           "PickRate": 1.82
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "chip",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -10558,6 +13255,33 @@
           "Spell": "Вспышка",
           "WinRate": 65.07,
           "PickRate": 1.8
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "eudora",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -10664,6 +13388,53 @@
           "WinRate": 49.8,
           "PickRate": 1.95
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "natalia",
+          "Advantage": 4.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "x-borg",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valir",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "helcurt",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lylia",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lapu-lapu",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 1.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -10768,6 +13539,43 @@
           "Spell": "Натиск",
           "WinRate": 48.5,
           "PickRate": 2.65
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "masha",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -10874,6 +13682,28 @@
           "WinRate": 57.9,
           "PickRate": 2.2
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "cyclops",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "johnson",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "odette",
+          "Advantage": 2.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -10977,6 +13807,58 @@
           "Spell": "Вспышка",
           "WinRate": 60.59,
           "PickRate": 2.48
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "freya",
+          "Advantage": 4.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "phoveus",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harith",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "martis",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karrie",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alucard",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 1.6,
+          "Rank": "all"
         }
       ]
     },
@@ -11082,6 +13964,48 @@
           "WinRate": 56.2,
           "PickRate": 3.18
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "saber",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "obsidia",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harith",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -11186,6 +14110,28 @@
           "WinRate": 52.74,
           "PickRate": 4
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "gloo",
+          "Advantage": 4.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 4.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fanny",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -11289,6 +14235,23 @@
           "Spell": "Огненный выстрел",
           "WinRate": 29.93,
           "PickRate": 2.55
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "odette",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "melissa",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -11452,6 +14415,98 @@
           "WinRate": 55.51,
           "PickRate": 4.02
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "ling",
+          "Advantage": 5.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanzo",
+          "Advantage": 4.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 4.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "x-borg",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "novaria",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valir",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "helcurt",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kimmy",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karrie",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "claude",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -11555,6 +14610,43 @@
           "Spell": "Натиск",
           "WinRate": 53.38,
           "PickRate": 5.48
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "sun",
+          "Advantage": 5.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gloo",
+          "Advantage": 4.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "esmeralda",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "claude",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 1.4,
+          "Rank": "all"
         }
       ]
     },
@@ -11660,6 +14752,33 @@
           "WinRate": 53.14,
           "PickRate": 6.9
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "estes",
+          "Advantage": 3.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yve",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bane",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -11763,6 +14882,18 @@
           "Spell": "Вспышка",
           "WinRate": 55.38,
           "PickRate": 2.28
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "bane",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "luo-yi",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -11868,6 +14999,28 @@
           "WinRate": 57.84,
           "PickRate": 2.54
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "helcurt",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aldous",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -11971,6 +15124,83 @@
           "Spell": "Вспышка",
           "WinRate": 56.12,
           "PickRate": 1.19
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "kaja",
+          "Advantage": 4.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "faramis",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "mathilda",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chip",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harith",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "joy",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhuxin",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lunox",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "suyou",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -12135,6 +15365,18 @@
           "WinRate": 53.78,
           "PickRate": 3.5
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "natalia",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karina",
+          "Advantage": 2.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -12239,7 +15481,8 @@
           "WinRate": 52.67,
           "PickRate": 1.98
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "phoveus",
@@ -12342,6 +15585,108 @@
           "Spell": "Отмщение",
           "WinRate": 56.23,
           "PickRate": 1.18
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "wanwan",
+          "Advantage": 6.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harith",
+          "Advantage": 5.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "freya",
+          "Advantage": 4.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alucard",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chou",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chip",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kagura",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "badang",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "paquito",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 1.7,
+          "Rank": "all"
         }
       ]
     },
@@ -12505,6 +15850,58 @@
           "WinRate": 54.8,
           "PickRate": 2.08
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "jawhead",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harley",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "chang-e",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zilong",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "selena",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nana",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -12608,6 +16005,23 @@
           "Spell": "Восстановление",
           "WinRate": 59.81,
           "PickRate": 2.65
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "valir",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natalia",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "masha",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -12714,6 +16128,18 @@
           "WinRate": 56.42,
           "PickRate": 4.35
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "harley",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gusion",
+          "Advantage": 2.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -12817,6 +16243,23 @@
           "Spell": "Вспышка",
           "WinRate": 56.67,
           "PickRate": 4.56
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "sun",
+          "Advantage": 3.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "argus",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lunox",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -12980,6 +16423,93 @@
           "WinRate": 48.13,
           "PickRate": 1.51
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "ling",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "nolan",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natalia",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lunox",
+          "Advantage": 3.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yve",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "valentina",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "benedetta",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "irithel",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "brody",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kaja",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "bruno",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "moskov",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "natan",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "clint",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -13085,7 +16615,8 @@
           "WinRate": 54.51,
           "PickRate": 2.07
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "silvanna",
@@ -13188,6 +16719,33 @@
           "Spell": "Окаменение",
           "WinRate": 57.54,
           "PickRate": 2.07
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "aamon",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "floryn",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "angela",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 1.8,
+          "Rank": "all"
         }
       ]
     },
@@ -13293,6 +16851,18 @@
           "Spell": "Вспышка",
           "WinRate": 54.2,
           "PickRate": 3.16
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "estes",
+          "Advantage": 4.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "rafaela",
+          "Advantage": 2.2,
+          "Rank": "all"
         }
       ]
     },
@@ -13456,6 +17026,53 @@
           "WinRate": 61.38,
           "PickRate": 1.3
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "jawhead",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "harley",
+          "Advantage": 3.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "saber",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karrie",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "layla",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanzo",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "franco",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -13561,7 +17178,8 @@
           "WinRate": 56.68,
           "PickRate": 7.66
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "terizla",
@@ -13665,6 +17283,13 @@
           "Spell": "Вспышка",
           "WinRate": 56.94,
           "PickRate": 2.31
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "argus",
+          "Advantage": 2.9,
+          "Rank": "all"
         }
       ]
     },
@@ -13828,6 +17453,18 @@
           "WinRate": 57.35,
           "PickRate": 3
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "alucard",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "dyrroth",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -13931,6 +17568,23 @@
           "Spell": "Вспышка",
           "WinRate": 49.46,
           "PickRate": 3.49
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "zilong",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lesley",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "julian",
+          "Advantage": 1.6,
+          "Rank": "all"
         }
       ]
     },
@@ -14036,6 +17690,43 @@
           "WinRate": 56.43,
           "PickRate": 2.5
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "argus",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yin",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "granger",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zhask",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "layla",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -14139,6 +17830,18 @@
           "Spell": "Вспышка",
           "WinRate": 53,
           "PickRate": 1.49
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "odette",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "melissa",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -14244,6 +17947,33 @@
           "WinRate": 52.85,
           "PickRate": 5
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "carmilla",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "atlas",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hirara",
+          "Advantage": 1.6,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -14347,6 +18077,63 @@
           "Spell": "Вспышка",
           "WinRate": 61.25,
           "PickRate": 3.13
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alice",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "balmond",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "thamuz",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "barats",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "tigreal",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "edith",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -14452,7 +18239,8 @@
           "WinRate": 55.89,
           "PickRate": 2.32
         }
-      ]
+      ],
+      "GoodAgainst": []
     },
     {
       "Id": "wanwan",
@@ -14559,6 +18347,63 @@
           "WinRate": 61.06,
           "PickRate": 2.63
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "yin",
+          "Advantage": 4.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 4.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "atlas",
+          "Advantage": 4.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "guinevere",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hanabi",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "beatrix",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "thamuz",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gord",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yu-zhong",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 1.7,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -14662,6 +18507,93 @@
           "Spell": "Вспышка",
           "WinRate": 51.51,
           "PickRate": 1.75
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "baxia",
+          "Advantage": 5.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "barats",
+          "Advantage": 5.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 4.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "phoveus",
+          "Advantage": 4.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "martis",
+          "Advantage": 3.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "balmond",
+          "Advantage": 3.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ruby",
+          "Advantage": 3.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "alpha",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "carmilla",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gatotkaca",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cici",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "tigreal",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "fredrinn",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "karrie",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "vexana",
+          "Advantage": 1.9,
+          "Rank": "all"
         }
       ]
     },
@@ -14767,6 +18699,33 @@
           "WinRate": 58.87,
           "PickRate": 4.9
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "belerick",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "popol-and-kupa",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "carmilla",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "yi-sun-shin",
+          "Advantage": 1.3,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -14871,6 +18830,13 @@
           "Spell": "Возмездие",
           "WinRate": 55.18,
           "PickRate": 8.84
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "thamuz",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -15035,6 +19001,53 @@
           "WinRate": 55.08,
           "PickRate": 1.38
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 3.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "ixia",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "floryn",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aurora",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "melissa",
+          "Advantage": 1.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 1.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kalea",
+          "Advantage": 1.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "sora",
+          "Advantage": 1.5,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -15138,6 +19151,13 @@
           "Spell": "Окаменение",
           "WinRate": 59.69,
           "PickRate": 2.44
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "minsitthar",
+          "Advantage": 2.0,
+          "Rank": "all"
         }
       ]
     },
@@ -15243,6 +19263,63 @@
           "WinRate": 57.92,
           "PickRate": 1.32
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 7.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hylos",
+          "Advantage": 3.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 2.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "barats",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 2.8,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "uranus",
+          "Advantage": 2.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cyclops",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "terizla",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khaleed",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "zetian",
+          "Advantage": 1.4,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -15346,6 +19423,18 @@
           "Spell": "Вспышка",
           "WinRate": 57.12,
           "PickRate": 6.28
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "tigreal",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "pharsa",
+          "Advantage": 1.4,
+          "Rank": "all"
         }
       ]
     },
@@ -15451,6 +19540,33 @@
           "WinRate": 54.82,
           "PickRate": 3.05
         }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "diggie",
+          "Advantage": 3.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kaja",
+          "Advantage": 2.4,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "arlott",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "hayabusa",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "jawhead",
+          "Advantage": 1.9,
+          "Rank": "all"
+        }
       ]
     },
     {
@@ -15554,6 +19670,58 @@
           "Spell": "Очищение",
           "WinRate": 58.83,
           "PickRate": 4.71
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "lolita",
+          "Advantage": 6.5,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "gloo",
+          "Advantage": 3.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "khufra",
+          "Advantage": 3.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "leomord",
+          "Advantage": 2.6,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "minotaur",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "lukas",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "obsidia",
+          "Advantage": 2.2,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "aulus",
+          "Advantage": 2.1,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "roger",
+          "Advantage": 2.0,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "kadita",
+          "Advantage": 1.5,
+          "Rank": "all"
         }
       ]
     },
@@ -15659,6 +19827,28 @@
           "Spell": "Натиск",
           "WinRate": 52.79,
           "PickRate": 2.19
+        }
+      ],
+      "GoodAgainst": [
+        {
+          "HeroId": "cici",
+          "Advantage": 2.7,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "xavier",
+          "Advantage": 2.3,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "angela",
+          "Advantage": 1.9,
+          "Rank": "all"
+        },
+        {
+          "HeroId": "cecilion",
+          "Advantage": 1.2,
+          "Rank": "all"
         }
       ]
     }

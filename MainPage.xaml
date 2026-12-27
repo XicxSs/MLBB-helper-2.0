@@ -20,7 +20,7 @@
                  HorizontalOptions="End" VerticalOptions="End"
                  TranslationX="175" TranslationY="180" Fill="#1C00C8FF" />
 
-        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,*"
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,*,Auto"
               Padding="18,18,18,0" RowSpacing="11">
             <Grid Grid.Row="0" ColumnDefinitions="*,Auto" ColumnSpacing="12">
                 <VerticalStackLayout Spacing="3" VerticalOptions="Center">
@@ -118,6 +118,13 @@
                                                        FontAttributes="Bold" TextColor="#D5F0FF"
                                                        LineBreakMode="TailTruncation" MaxLines="1" />
                                             </Border>
+                                            <Button HorizontalOptions="End" VerticalOptions="Start"
+                                                    Margin="0,8,8,0" Padding="0" WidthRequest="34"
+                                                    HeightRequest="34" CornerRadius="17" FontSize="19"
+                                                    BackgroundColor="#CC101D35" TextColor="#FFD06E"
+                                                    Text="{Binding FavoriteGlyph}"
+                                                    CommandParameter="{Binding .}"
+                                                    Clicked="OnFavoriteClicked" />
                                         </Grid>
                                         <VerticalStackLayout Grid.Row="1" Padding="11,9,11,11" Spacing="3">
                                             <Label Text="{Binding Name}" FontSize="15" FontAttributes="Bold"
@@ -125,6 +132,9 @@
                                                    MaxLines="1" />
                                             <Label Text="{Binding LaneDisplay}" FontSize="10"
                                                    TextColor="#9EC4E8" LineBreakMode="TailTruncation"
+                                                   MaxLines="1" />
+                                            <Label Text="{Binding BuildLabel}" FontSize="10"
+                                                   TextColor="#70D9FF" LineBreakMode="TailTruncation"
                                                    MaxLines="1" />
                                         </VerticalStackLayout>
                                     </Grid>
@@ -134,6 +144,25 @@
                     </CollectionView.ItemTemplate>
                 </CollectionView>
             </RefreshView>
+
+            <Border Grid.Row="6" Margin="0,2,0,9" Padding="6,6"
+                    Stroke="#35527399" StrokeThickness="1"
+                    StrokeShape="RoundRectangle 22" BackgroundColor="#D6101C31">
+                <Grid ColumnDefinitions="*,*,*" ColumnSpacing="4">
+                    <Button x:Name="HeroesTabButton" Grid.Column="0" Text="♙  Герои"
+                            CommandParameter="heroes" Clicked="OnTabTapped"
+                            BackgroundColor="Transparent" TextColor="#62D3FF"
+                            FontSize="12" FontAttributes="Bold" Padding="6,8" />
+                    <Button x:Name="BuildsTabButton" Grid.Column="1" Text="⚔  Сборки"
+                            CommandParameter="builds" Clicked="OnTabTapped"
+                            BackgroundColor="Transparent" TextColor="#91A9C6"
+                            FontSize="12" Padding="6,8" />
+                    <Button x:Name="FavoritesTabButton" Grid.Column="2" Text="☆  Избранное"
+                            CommandParameter="favorites" Clicked="OnTabTapped"
+                            BackgroundColor="Transparent" TextColor="#91A9C6"
+                            FontSize="12" Padding="6,8" />
+                </Grid>
+            </Border>
         </Grid>
     </Grid>
 </ContentPage>

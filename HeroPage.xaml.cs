@@ -7,8 +7,12 @@ namespace MlbbHelper;
 
 public partial class HeroPage : ContentPage
 {
+    static readonly string[] RankKeys = ["all", "epic", "legend", "mythic", "honor", "glory"];
+    static readonly string[] RankLabels = ["Все ранги", "Эпик", "Легенда", "Мифик", "Мифическая честь", "Мифическая слава"];
     readonly Hero _hero;
+    readonly SemaphoreSlim _sectionTransitionLock = new(1, 1);
     bool _checkedOnline;
+    bool _rankReady;
     bool _showingBuilds;
 
     public HeroPage(Hero hero)
@@ -16,6 +20,9 @@ public partial class HeroPage : ContentPage
         InitializeComponent();
         _hero = hero;
         BindingContext = hero;
+        RankPicker.ItemsSource = RankLabels;
+        RankPicker.SelectedIndex = 0;
+        _rankReady = true;
         UpdateSectionStyles();
         ShowDetails();
         UpdateStatusLabel.Text = "Показываем сохранённые данные…";
@@ -27,16 +34,32 @@ public partial class HeroPage : ContentPage
         if (_checkedOnline)
             return;
 
+        if (_checkedOnline)
+        {
+            ShowDetails();
+            return;
+        }
         _checkedOnline = true;
-        UpdateStatusLabel.Text = "Проверяем свежие контрпики и сборки…";
+        await RefreshSelectedRankAsync();
+    }
 
+    async void OnRankChanged(object? sender, EventArgs e)
+    {
+        if (_rankReady)
+            await RefreshSelectedRankAsync();
+    }
+
+    async Task RefreshSelectedRankAsync()
+    {
+        var index = Math.Clamp(RankPicker.SelectedIndex, 0, RankKeys.Length - 1);
+        UpdateStatusLabel.Text = $"Проверяем контрпики и сборки: {RankLabels[index]}…";
         try
         {
-            var updated = await DataService.Instance.RefreshHeroDetailsAsync(_hero);
+            var updated = await DataService.Instance.RefreshHeroDetailsAsync(_hero, RankKeys[index]);
             ShowDetails();
             UpdateStatusLabel.Text = updated
-                ? "Данные профиля обновлены через интернет."
-                : "Показаны сохранённые данные. Для проверки обновлений подключитесь к интернету.";
+                ? $"Статистика ранга «{RankLabels[index]}» обновлена."
+                : "Показан кэш. Источник пока не прислал изменений.";
         }
         catch
         {
@@ -47,12 +70,16 @@ public partial class HeroPage : ContentPage
     void ShowDetails()
     {
         var service = DataService.Instance;
-        var counters = service.GetCounters(_hero);
-        var builds = service.GetBuilds(_hero);
+        var rank = RankKeys[Math.Clamp(RankPicker.SelectedIndex, 0, RankKeys.Length - 1)];
+        var counters = service.GetCounters(_hero, rank);
+        var goodAgainst = service.GetGoodAgainst(_hero, rank);
+        var builds = service.GetBuilds(_hero, rank);
 
         BindableLayout.SetItemsSource(CounterBox, counters);
-        BindableLayout.SetItemsSource(BuildBox, service.GetBuildCards(_hero));
+        BindableLayout.SetItemsSource(GoodAgainstBox, goodAgainst);
+        BindableLayout.SetItemsSource(BuildBox, service.GetBuildCards(_hero, rank));
         NoCountersLabel.IsVisible = counters.Count == 0;
+        NoGoodAgainstLabel.IsVisible = goodAgainst.Count == 0;
         NoBuildsLabel.IsVisible = builds.Count == 0;
 
         if (builds.Count > 0)
@@ -60,7 +87,7 @@ public partial class HeroPage : ContentPage
             var rank = builds[0].Rank.Equals("all", StringComparison.OrdinalIgnoreCase)
                 ? "всех рангов"
                 : $"ранга «{GameLocalization.RankName(builds[0].Rank)}»";
-            BuildNoteLabel.Text = $"Популярные варианты для {rank}. Названия предметов показаны под иконками.";
+            BuildNoteLabel.Text = $"Варианты для {rank} по статистике рейтинговых матчей. Это не персональные сборки про-игроков. Предметы подписаны под иконками.";
         }
         else
         {
@@ -76,8 +103,6 @@ public partial class HeroPage : ContentPage
     {
         SetTabStyle(CounterTabButton, !_showingBuilds);
         SetTabStyle(BuildTabButton, _showingBuilds);
-        CounterSection.IsVisible = !_showingBuilds;
-        BuildSection.IsVisible = _showingBuilds;
     }
 
     static void SetTabStyle(Button button, bool isSelected)
@@ -92,9 +117,30 @@ public partial class HeroPage : ContentPage
         if (sender is not Button { CommandParameter: string section })
             return;
 
-        _showingBuilds = section == "builds";
-        UpdateSectionStyles();
-        await PageScroll.ScrollToAsync(0, 0, true);
+        var showBuilds = section == "builds";
+        if (showBuilds == _showingBuilds || !await _sectionTransitionLock.WaitAsync(0))
+            return;
+
+        try
+        {
+            var current = _showingBuilds ? BuildSection : CounterSection;
+            var next = showBuilds ? BuildSection : CounterSection;
+            await current.FadeTo(0, 90, Easing.CubicIn);
+            current.IsVisible = false;
+            next.Opacity = 0;
+            next.TranslationX = showBuilds ? 14 : -14;
+            next.IsVisible = true;
+            _showingBuilds = showBuilds;
+            UpdateSectionStyles();
+            await Task.WhenAll(
+                next.FadeTo(1, 180, Easing.CubicOut),
+                next.TranslateTo(0, 0, 180, Easing.CubicOut));
+            await PageScroll.ScrollToAsync(0, 0, true);
+        }
+        finally
+        {
+            _sectionTransitionLock.Release();
+        }
     }
 
     async void OnBackTapped(object? sender, EventArgs e)
