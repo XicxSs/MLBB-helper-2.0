@@ -219,7 +219,7 @@ public sealed class DataService
         return items.Where(item => string.Equals(rankSelector(item), "all", StringComparison.OrdinalIgnoreCase)).ToList();
     }
 
-    static IEnumerable<string> GetCompletionItems(string lane, Hero hero)
+    IEnumerable<string> GetCompletionItems(string lane, Hero hero)
     {
         var candidates = lane.ToLowerInvariant() switch
         {
