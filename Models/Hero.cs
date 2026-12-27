@@ -26,7 +26,10 @@ public sealed class Hero
     public List<string> Lanes { get; set; } = new();
     public string Image { get; set; } = "";
     public string? ImageUrl { get; set; }
+    [JsonIgnore]
+    public bool IsFavorite { get; set; }
     public List<HeroCounter> Counters { get; set; } = new();
+    public List<HeroCounter> GoodAgainst { get; set; } = new();
     public List<Build> Builds { get; set; } = new();
 
     [JsonIgnore]
@@ -53,6 +56,18 @@ public sealed class Hero
 
     [JsonIgnore]
     public string Initial => string.IsNullOrWhiteSpace(Name) ? "?" : Name[..1];
+
+    [JsonIgnore]
+    public string BuildLabel => Builds.Count == 0 ? "Сборки загрузятся в профиле" : $"Сборок: {Builds.Count}";
+
+    [JsonIgnore]
+    public string FavoriteGlyph => IsFavorite ? "★" : "☆";
+
+    [JsonIgnore]
+    public string SearchIndex => string.Join(' ', new[]
+    {
+        Name, NameEn, Id.Replace('-', ' '), RoleDisplay, LaneDisplay
+    }).ToLowerInvariant().Replace('ё', 'е');
 }
 
 public sealed class HeroCounter
@@ -104,12 +119,24 @@ public sealed class Build
 public sealed class CounterView
 {
     public Hero Hero { get; set; } = null!;
+    public Hero SelectedHero { get; set; } = null!;
     public double Advantage { get; set; }
+    public string Rank { get; set; } = "all";
+    public bool IsCounter { get; set; }
+    public string Reason { get; set; } = "";
 
     [JsonIgnore]
-    public string AdvantageText => Advantage > 0
-        ? $"Преимущество +{Advantage.ToString("0.#", CultureInfo.GetCultureInfo("ru-RU"))} п. п."
-        : "Подходит против этого героя";
+    public string AdvantageText
+    {
+        get
+        {
+            var value = Advantage.ToString("0.#", CultureInfo.GetCultureInfo("ru-RU"));
+            var rank = GameLocalization.RankName(Rank);
+            return IsCounter
+                ? $"{rank}: {Hero.Name} против {SelectedHero.Name} +{value} п. п."
+                : $"{rank}: {SelectedHero.Name} против {Hero.Name} +{value} п. п.";
+        }
+    }
 }
 
 public sealed class BuildCardView
@@ -122,4 +149,8 @@ public sealed class BuildItemView
 {
     public string Name { get; set; } = "";
     public ImageSource Image { get; set; } = null!;
+    public bool IsCore { get; set; }
+
+    [JsonIgnore]
+    public string SourceLabel => IsCore ? "ЯДРО" : "ДОБАВЛЕНО";
 }

@@ -56,6 +56,15 @@
                     </Grid>
                 </Border>
 
+                <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                    <Label Text="МЕТА ПО РАНГУ" FontSize="10" CharacterSpacing="1.5"
+                           FontAttributes="Bold" TextColor="#89B7DE" VerticalOptions="Center" />
+                    <Picker x:Name="RankPicker" Grid.Column="1" Title="Все ранги"
+                            SelectedIndexChanged="OnRankChanged" TextColor="#EAF6FF"
+                            TitleColor="#91B5D9" BackgroundColor="#182A49"
+                            WidthRequest="190" />
+                </Grid>
+
                 <Border Style="{StaticResource Glass}" Padding="4">
                     <Grid ColumnDefinitions="*,*" ColumnSpacing="4">
                         <Button x:Name="CounterTabButton" Grid.Column="0" Text="Контрпики"
@@ -75,6 +84,8 @@
                                TextColor="#EDF7FF" />
                         <Label Text="Герои, против которых выбранный персонаж показывает более низкий процент побед."
                                FontSize="12" TextColor="#91B5D9" />
+                        <Label Text="п. п. — разница доли побед в выборке, а не шанс победы в одном матче."
+                               FontSize="11" TextColor="#7899BD" />
                     </VerticalStackLayout>
 
                     <Label x:Name="NoCountersLabel"
@@ -103,6 +114,47 @@
                                                    TextColor="#9CBDE0" />
                                             <Label Text="{Binding AdvantageText}" FontSize="11"
                                                    FontAttributes="Bold" TextColor="#74D9FF" />
+                                            <Label Text="{Binding Reason}" FontSize="11"
+                                                   TextColor="#B6CDE4" LineBreakMode="WordWrap" MaxLines="3" />
+                                        </VerticalStackLayout>
+                                    </Grid>
+                                </Border>
+                            </DataTemplate>
+                        </BindableLayout.ItemTemplate>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="3" Margin="0,8,0,0">
+                        <Label Text="Кого герой контрит" FontSize="18" FontAttributes="Bold"
+                               TextColor="#EDF7FF" />
+                        <Label Text="Матчапы, где герой показывает преимущество по статистике."
+                               FontSize="12" TextColor="#91B5D9" />
+                        <Label Text="п. п. — разница доли побед в выборке, не вероятность победы в матче."
+                               FontSize="11" TextColor="#7899BD" />
+                    </VerticalStackLayout>
+                    <Label x:Name="NoGoodAgainstLabel"
+                           Text="Для этого героя пока нет данных по сильным матчапам."
+                           IsVisible="False" FontSize="13" TextColor="#A9C7E4" Padding="12,10" />
+                    <VerticalStackLayout x:Name="GoodAgainstBox" Spacing="9">
+                        <BindableLayout.ItemTemplate>
+                            <DataTemplate>
+                                <Border Style="{StaticResource Glass}" Padding="9">
+                                    <Border.GestureRecognizers>
+                                        <TapGestureRecognizer Tapped="OnCounterTapped" CommandParameter="{Binding .}" />
+                                    </Border.GestureRecognizers>
+                                    <Grid ColumnDefinitions="52,*" ColumnSpacing="11">
+                                        <Border WidthRequest="52" HeightRequest="62" Stroke="#5572D8A5"
+                                                StrokeThickness="1" StrokeShape="RoundRectangle 14"
+                                                BackgroundColor="#172D50">
+                                            <Image Source="{Binding Hero.Portrait}" Aspect="AspectFill" />
+                                        </Border>
+                                        <VerticalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                                            <Label Text="{Binding Hero.Name}" FontSize="15" FontAttributes="Bold"
+                                                   TextColor="#EDF7FF" />
+                                            <Label Text="{Binding Hero.RoleDisplay}" FontSize="11" TextColor="#9CBDE0" />
+                                            <Label Text="{Binding AdvantageText}" FontSize="11" FontAttributes="Bold"
+                                                   TextColor="#82E4C5" />
+                                        <Label Text="{Binding Reason}" FontSize="11"
+                                               TextColor="#B6CDE4" LineBreakMode="WordWrap" MaxLines="3" />
                                         </VerticalStackLayout>
                                     </Grid>
                                 </Border>
@@ -132,30 +184,31 @@
                                         <Label Text="{Binding Build.Title}" FontSize="13" FontAttributes="Bold"
                                                TextColor="#75D8FF" />
 
-                                        <ScrollView Orientation="Horizontal"
-                                                    HorizontalScrollBarVisibility="Never"
-                                                    VerticalScrollBarVisibility="Never">
-                                            <HorizontalStackLayout BindableLayout.ItemsSource="{Binding Items}"
-                                                                   Spacing="5">
-                                                <BindableLayout.ItemTemplate>
-                                                    <DataTemplate>
-                                                        <VerticalStackLayout WidthRequest="54" Spacing="3">
-                                                            <Border WidthRequest="48" HeightRequest="48"
-                                                                    Stroke="#5577A8D3" StrokeThickness="1"
-                                                                    StrokeShape="RoundRectangle 13"
-                                                                    BackgroundColor="#252B4562" Padding="3">
-                                                                <Image Source="{Binding Image}" Aspect="AspectFit" />
-                                                            </Border>
-                                                            <Label Text="{Binding Name}" FontSize="9"
-                                                                   TextColor="#BDD6EC"
-                                                                   HorizontalTextAlignment="Center"
-                                                                   LineBreakMode="TailTruncation"
-                                                                   MaxLines="2" HeightRequest="23" />
-                                                        </VerticalStackLayout>
-                                                    </DataTemplate>
-                                                </BindableLayout.ItemTemplate>
-                                            </HorizontalStackLayout>
-                                        </ScrollView>
+                                        <FlexLayout Direction="Row" Wrap="Wrap"
+                                                    JustifyContent="SpaceBetween"
+                                                    BindableLayout.ItemsSource="{Binding Items}">
+                                            <BindableLayout.ItemTemplate>
+                                                <DataTemplate>
+                                                    <VerticalStackLayout WidthRequest="82" Spacing="3" Margin="0,0,0,8">
+                                                        <Label Text="{Binding SourceLabel}" FontSize="8"
+                                                               FontAttributes="Bold" TextColor="#82CFFF"
+                                                               HorizontalTextAlignment="Center" />
+                                                        <Border WidthRequest="48" HeightRequest="48"
+                                                                HorizontalOptions="Center"
+                                                                Stroke="#5577A8D3" StrokeThickness="1"
+                                                                StrokeShape="RoundRectangle 13"
+                                                                BackgroundColor="#252B4562" Padding="3">
+                                                            <Image Source="{Binding Image}" Aspect="AspectFit" />
+                                                        </Border>
+                                                        <Label Text="{Binding Name}" FontSize="9"
+                                                               TextColor="#BDD6EC"
+                                                               HorizontalTextAlignment="Center"
+                                                               LineBreakMode="TailTruncation"
+                                                               MaxLines="2" HeightRequest="23" />
+                                                    </VerticalStackLayout>
+                                                </DataTemplate>
+                                            </BindableLayout.ItemTemplate>
+                                        </FlexLayout>
 
                                         <Label Text="{Binding Build.Extra}" FontSize="12"
                                                TextColor="#B4D1EA" LineBreakMode="WordWrap" />

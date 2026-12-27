@@ -1,25 +1,7 @@
-using System.Text;
-
 namespace MlbbHelper.Services;
 
 public static class GameLocalization
 {
-    static readonly (string Latin, string Cyrillic)[] LetterPairs =
-    {
-        ("shch", "щ"), ("zh", "ж"), ("kh", "х"), ("ch", "ч"), ("sh", "ш"),
-        ("ts", "ц"), ("yu", "ю"), ("ya", "я"), ("yo", "ё"), ("ph", "ф"),
-        ("th", "т"), ("ng", "нг"), ("qu", "кв")
-    };
-
-    static readonly Dictionary<char, string> Letters = new()
-    {
-        ['a'] = "а", ['b'] = "б", ['c'] = "к", ['d'] = "д", ['e'] = "э",
-        ['f'] = "ф", ['g'] = "г", ['h'] = "х", ['i'] = "и", ['j'] = "дж",
-        ['k'] = "к", ['l'] = "л", ['m'] = "м", ['n'] = "н", ['o'] = "о",
-        ['p'] = "п", ['q'] = "к", ['r'] = "р", ['s'] = "с", ['t'] = "т",
-        ['u'] = "у", ['v'] = "в", ['w'] = "в", ['x'] = "кс", ['y'] = "й", ['z'] = "з"
-    };
-
     static readonly Dictionary<string, string> Roles = new(StringComparer.OrdinalIgnoreCase)
     {
         ["Assassin"] = "Убийца",
@@ -102,36 +84,88 @@ public static class GameLocalization
         ["aamon"] = "Эймон", ["akai"] = "Акай", ["aldous"] = "Олдос", ["alice"] = "Алиса",
         ["alpha"] = "Альфа", ["alucard"] = "Алукард", ["angela"] = "Ангела", ["argus"] = "Аргус",
         ["arlott"] = "Арлотт", ["atlas"] = "Атлас", ["aulus"] = "Аулус", ["aurora"] = "Аврора",
-        ["badang"] = "Баданг", ["balmond"] = "Бальмонд", ["bane"] = "Бэйн", ["barats"] = "Баратс",
-        ["baxia"] = "Баксия", ["beatrix"] = "Беатрис", ["belerick"] = "Белерик", ["benedetta"] = "Бенедетта",
-        ["brody"] = "Броди", ["bruno"] = "Бруно", ["carmilla"] = "Кармилла", ["cecilion"] = "Сесилион",
-        ["chang-e"] = "Чанъэ", ["chip"] = "Чип", ["chou"] = "Чу", ["cici"] = "Сиси", ["claude"] = "Клод",
-        ["clint"] = "Клинт", ["cyclops"] = "Циклоп", ["diggie"] = "Дигги", ["dyrroth"] = "Диррот",
-        ["edith"] = "Эдит", ["esmeralda"] = "Эсмеральда", ["estes"] = "Эстес", ["eudora"] = "Эудора",
+        ["badang"] = "Баданг", ["balmond"] = "Бальмонд", ["bane"] = "Бэйн", ["barats"] = "Бартс",
+        ["baxia"] = "Баксий", ["beatrix"] = "Беатрис", ["belerick"] = "Белерик", ["benedetta"] = "Бенедетта",
+        ["brody"] = "Броуди", ["bruno"] = "Бруно", ["carmilla"] = "Кармилла", ["cecilion"] = "Сесилион",
+        ["chang-e"] = "Чан'Э", ["chip"] = "Чип", ["chou"] = "Чу", ["cici"] = "Чичи", ["claude"] = "Клауд",
+        ["clint"] = "Клинт", ["cyclops"] = "Циклоп", ["diggie"] = "Дигги", ["dori"] = "Дори", ["dyrroth"] = "Дариус",
+        ["edith"] = "Эдит", ["esmeralda"] = "Эсмеральда", ["estes"] = "Эстес", ["eudora"] = "Эйдора",
         ["fanny"] = "Фанни", ["faramis"] = "Фарамис", ["floryn"] = "Флорин", ["franco"] = "Франко",
         ["fredrinn"] = "Фредрин", ["freya"] = "Фрея", ["gatotkaca"] = "Гатоткача", ["gloo"] = "Глу",
         ["gord"] = "Горд", ["granger"] = "Грейнджер", ["grock"] = "Грок", ["guinevere"] = "Гвиневра",
-        ["gusion"] = "Гусион", ["hanabi"] = "Ханаби", ["hanzo"] = "Ханзо", ["harith"] = "Харит",
-        ["harley"] = "Харли", ["hayabusa"] = "Хаябуса", ["helcurt"] = "Хелкерт", ["hilda"] = "Хильда",
-        ["hirara"] = "Хирара", ["hylos"] = "Хилос", ["irithel"] = "Иритэль", ["ixia"] = "Иксия",
-        ["jawhead"] = "Джаухед", ["johnson"] = "Джонсон", ["joy"] = "Джой", ["julian"] = "Джулиан",
-        ["kadita"] = "Кадита", ["kagura"] = "Кагура", ["kaja"] = "Каджа", ["kalea"] = "Калеа",
+        ["gusion"] = "Госсен", ["hanabi"] = "Ханаби", ["hanzo"] = "Ханзо", ["harith"] = "Харит",
+        ["harley"] = "Харли", ["hayabusa"] = "Хаябуса", ["helcurt"] = "Хелкарт", ["hilda"] = "Хильда",
+        ["hirara"] = "Хирара", ["hylos"] = "Хилос", ["irithel"] = "Иритель", ["ixia"] = "Иксия",
+        ["jawhead"] = "Кусака", ["johnson"] = "Джонсон", ["joy"] = "Джой", ["julian"] = "Джулиан",
+        ["kadita"] = "Кадита", ["kagura"] = "Кагура", ["kaja"] = "Кайя", ["kalea"] = "Калеа",
         ["karina"] = "Карина", ["karrie"] = "Кэрри", ["khaleed"] = "Халид", ["khufra"] = "Хуфра",
         ["kimmy"] = "Кимми", ["lancelot"] = "Ланселот", ["lapu-lapu"] = "Лапу-Лапу", ["layla"] = "Лейла",
         ["leomord"] = "Леоморд", ["lesley"] = "Лесли", ["ling"] = "Линг", ["lolita"] = "Лолита",
-        ["lukas"] = "Лукас", ["lunox"] = "Лунокс", ["luo-yi"] = "Ло И", ["lylia"] = "Лилия",
+        ["lukas"] = "Лукас", ["lunox"] = "Люнокс", ["luo-yi"] = "Ло Йи", ["lylia"] = "Лилия",
         ["marcel"] = "Марсель", ["martis"] = "Мартис", ["masha"] = "Маша", ["mathilda"] = "Матильда",
         ["melissa"] = "Мелисса", ["minotaur"] = "Минотавр", ["minsitthar"] = "Минситтар", ["miya"] = "Мия",
         ["moskov"] = "Москов", ["nana"] = "Нана", ["natalia"] = "Наталья", ["natan"] = "Натан",
         ["nolan"] = "Нолан", ["novaria"] = "Новария", ["obsidia"] = "Обсидия", ["odette"] = "Одетта",
-        ["paquito"] = "Пакито", ["pharsa"] = "Фарса", ["phoveus"] = "Фовеус", ["popol-and-kupa"] = "Пополь и Купа",
-        ["rafaela"] = "Рафаэла", ["roger"] = "Роджер", ["ruby"] = "Руби", ["saber"] = "Сэйбер",
-        ["selena"] = "Селена", ["silvanna"] = "Сильванна", ["sora"] = "Сора", ["sun"] = "Сун",
-        ["suyou"] = "Сую", ["terizla"] = "Теризла", ["thamuz"] = "Тамуз", ["tigreal"] = "Тигрил",
+        ["paquito"] = "Пакито", ["pharsa"] = "Фаша", ["phoveus"] = "Фовиус", ["popol-and-kupa"] = "Пополь и Купа",
+        ["rafaela"] = "Рафаэль", ["roger"] = "Роджер", ["ruby"] = "Руби", ["saber"] = "Сабер",
+        ["selena"] = "Селена", ["silvanna"] = "Сильвана", ["sora"] = "Сора", ["sun"] = "Сан",
+        ["suyou"] = "Су Е", ["terizla"] = "Тэризла", ["thamuz"] = "Тамуз", ["tigreal"] = "Тигрил",
         ["uranus"] = "Уранус", ["vale"] = "Вэйл", ["valentina"] = "Валентина", ["valir"] = "Валир",
         ["vexana"] = "Вексана", ["wanwan"] = "Ванван", ["x-borg"] = "Икс Борг", ["xavier"] = "Ксавьер",
-        ["yi-sun-shin"] = "И Сун-Шин", ["yin"] = "Инь", ["yu-zhong"] = "Юй Чжун", ["yve"] = "Ив",
-        ["zetian"] = "Цзэтянь", ["zhask"] = "Жаск", ["zhuxin"] = "Чжусинь", ["zilong"] = "Зилонг",
+        ["yi-sun-shin"] = "Ли Сун-Син", ["yin"] = "Инь", ["yu-zhong"] = "Чонг", ["yve"] = "Ив",
+        ["zetian"] = "Цзэтянь", ["zhask"] = "Заск", ["zhuxin"] = "Чжусинь", ["zilong"] = "Зилонг",
+    };
+
+    static readonly Dictionary<string, string> ItemNames = new(StringComparer.OrdinalIgnoreCase)
+    {
+        ["Antique Cuirass"] = "Древняя кираса", ["Arcane Boots"] = "Сапоги заклинателя",
+        ["Ares Belt"] = "Пояс Ареса", ["Athena's Shield"] = "Щит Афины", ["Azure Blade"] = "Лазурный клинок",
+        ["Berserker's Fury"] = "Ярость берсерка", ["Black Ice Shield"] = "Щит из чёрного льда",
+        ["Blade Armor"] = "Шипованная броня", ["Blade of Despair"] = "Клинок отчаяния",
+        ["Blade of the Heptaseas"] = "Клинок семи морей", ["Blood Wings"] = "Кровавые крылья",
+        ["Bloodlust Axe"] = "Кровавый топор", ["Book of Sages"] = "Книга мудрости", ["Boots"] = "Ботинки",
+        ["Brute Force Breastplate"] = "Кираса грубой силы", ["Bud of Hope"] = "Росток надежды",
+        ["Calamity Reaper"] = "Жнец бедствия", ["Chastise Pauldron"] = "Наплечники наказания",
+        ["Clock of Destiny"] = "Часы судьбы", ["Concentrated Energy"] = "Концентрированная энергия",
+        ["Corrosion Scythe"] = "Коса коррозии", ["Cursed Helmet"] = "Проклятый шлем", ["Dagger"] = "Кинжал",
+        ["Demon Hunter Sword"] = "Меч охотника на демонов", ["Demon Shoes"] = "Обувь демона",
+        ["Divine Glaive"] = "Божественный меч", ["Dominance Ice"] = "Господство льда",
+        ["Dreadnaught Armor"] = "Броня неустрашимости", ["Elegant Gem"] = "Элегантный самоцвет",
+        ["Enchanted Talisman"] = "Зачарованный талисман", ["Endless Battle"] = "Бесконечная битва",
+        ["Exotic Veil"] = "Иноземная маска",
+        ["Feather of Heaven"] = "Райское перо",
+        ["Fleeting Time"] = "Мимолётное время", ["Flower of Hope"] = "Цветок надежды",
+        ["Fury Hammer"] = "Молот гнева", ["Genius Wand"] = "Палочка гения", ["Glowing Wand"] = "Пылающий жезл",
+        ["Golden Staff"] = "Золотой посох",
+        ["Guardian Helmet"] = "Защитный шлем", ["Haas' Claws"] = "Когти Хааса",
+        ["Healing Necklace"] = "Исцеляющее ожерелье", ["Hero's Ring"] = "Кольцо героя",
+        ["Holy Crystal"] = "Священный кристалл", ["Hunter Strike"] = "Удар охотника",
+        ["Ice Queen Wand"] = "Жезл снежной королевы", ["Immortality"] = "Бессмертие",
+        ["Iron Hunting Bow"] = "Железный охотничий лук",
+        ["Lantern of Hope"] = "Фонарь надежды", ["Leather Jerkin"] = "Кожаная броня",
+        ["Legion Sword"] = "Меч легионера", ["Lightning Truncheon"] = "Жезл молний",
+        ["Magic Blade"] = "Магический клинок", ["Magic Necklace"] = "Магическое ожерелье",
+        ["Magic Potion"] = "Магическое зелье", ["Magic Resist Cloak"] = "Плащ сопротивления магии",
+        ["Magic Shoes"] = "Магические сапоги", ["Magic Wand"] = "Волшебная палочка",
+        ["Malefic Roar"] = "Злобный рык",
+        ["Molten Essence"] = "Расплавленная субстанция", ["Mystery Codex"] = "Магическая книга",
+        ["Mystic Container"] = "Загадочный сосуд", ["Necklace of Durance"] = "Ожерелье стойкости",
+        ["Ogre Tomahawk"] = "Топор великана", ["Oracle"] = "Оракул", ["Power Crystal"] = "Кристалл силы",
+        ["Power Potion"] = "Зелье силы", ["Queen's Wings"] = "Крылья королевы",
+        ["Radiant Armor"] = "Сияющая броня", ["Rapid Boots"] = "Сапоги-скороходы",
+        ["Regular Spear"] = "Обычное копьё", ["Rock Potion"] = "Зелье стойкости",
+        ["Rose Gold Meteor"] = "Золотой метеор",
+        ["Scarlet Phantom"] = "Алый фантом", ["Sea Halberd"] = "Трезубец",
+        ["Shadow Twinblades"] = "Теневые клинки", ["Shimmering Lantern"] = "Мерцающий фонарь",
+        ["Silence Robe"] = "Роба тишины", ["Sky Piercer"] = "Пронзающий небеса",
+        ["Steel Legplates"] = "Стальные ножные латы",
+        ["Swift Boots"] = "Сапоги стремительности",
+        ["Thunder Belt"] = "Штормовой пояс", ["Tome of Evil"] = "Книга зла", ["Tough Boots"] = "Прочные сапоги",
+        ["Twilight Armor"] = "Сумеречная броня", ["Valkyrie's Shield"] = "Щит валькирии",
+        ["Vampire Mallet"] = "Булава вампира", ["Vitality Crystal"] = "Кристалл здоровья",
+        ["War Axe"] = "Топор войны", ["Warrior Boots"] = "Сапоги воина", ["Wind of Nature"] = "Ветер природы",
+        ["Windtalker"] = "Говорящий с ветром", ["Winter Crown"] = "Зимняя корона",
+        ["Wishing Lantern"] = "Фонарь желаний"
     };
 
     public static string RoleName(string role) => Roles.TryGetValue(role, out var value) ? value : role;
@@ -140,57 +174,10 @@ public static class GameLocalization
     public static string SpellName(string name) => Spells.TryGetValue(name, out var value) ? value : name;
     public static string TalentName(string name) => Talents.TryGetValue(name, out var value) ? value : name;
     public static string HeroName(string id, string englishName) =>
-        HeroNames.TryGetValue(id, out var value) ? value : Transliterate(englishName);
+        HeroNames.TryGetValue(id, out var value) ? value : englishName;
 
-    static string Transliterate(string value)
-    {
-        var input = value.ToLowerInvariant();
-        var output = new StringBuilder(input.Length * 2);
-        var capitalizeNext = true;
-
-        for (var index = 0; index < input.Length;)
-        {
-            if (char.IsWhiteSpace(input[index]) || input[index] is '-' or '\'' or '.')
-            {
-                output.Append(input[index]);
-                capitalizeNext = true;
-                index++;
-                continue;
-            }
-
-            string? converted = null;
-            foreach (var pair in LetterPairs)
-            {
-                if (input.AsSpan(index).StartsWith(pair.Latin, StringComparison.Ordinal))
-                {
-                    converted = pair.Cyrillic;
-                    index += pair.Latin.Length;
-                    break;
-                }
-            }
-
-            if (converted is null)
-            {
-                converted = Letters.TryGetValue(input[index], out var letter)
-                    ? letter
-                    : input[index].ToString();
-                index++;
-            }
-
-            if (capitalizeNext)
-            {
-                output.Append(converted[..1].ToUpperInvariant());
-                output.Append(converted[1..]);
-                capitalizeNext = false;
-            }
-            else
-            {
-                output.Append(converted);
-            }
-        }
-
-        return output.ToString();
-    }
+    public static string ItemName(string englishName) =>
+        ItemNames.TryGetValue(englishName.Trim(), out var value) ? value : englishName;
 
     public static string RankName(string rank) => rank.ToLowerInvariant() switch
     {
